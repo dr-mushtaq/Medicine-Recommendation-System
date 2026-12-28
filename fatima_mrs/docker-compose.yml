@@ -1,0 +1,100 @@
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15
+    container_name: mrs_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: medicine_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+    restart: unless-stopped
+
+  # MongoDB
+  mongodb:
+    image: mongo:6.0
+    container_name: mrs_mongodb
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: password
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    restart: unless-stopped
+
+  # FastAPI Backend
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      cache_from:
+        - mrs_backend:latest
+    image: mrs_backend:latest
+    container_name: mrs_backend
+    environment:
+      DATABASE_URL: postgresql://postgres:password@postgres:5432/medicine_db
+      MONGODB_URL: mongodb://root:password@mongodb:27017
+      MONGODB_DB: medicine_logs
+      SECRET_KEY: your-secret-key-change-this
+      DEBUG: "false"
+      PYTHONUNBUFFERED: "1"
+      PIP_NO_CACHE_DIR: "1"
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+      - mongodb
+    volumes:
+      - ./backend:/app
+      - ./models:/app/models
+      - ./database:/app/database
+      - pip_cache:/root/.cache/pip
+    working_dir: /app
+    command: >
+      sh -c "sleep 15 &&
+             python database/seed_data.py &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    restart: unless-stopped
+
+  # Streamlit Frontend
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      cache_from:
+        - mrs_frontend:latest
+    image: mrs_frontend:latest
+    container_name: mrs_frontend
+    environment:
+      STREAMLIT_SERVER_PORT: 8501
+      STREAMLIT_SERVER_ADDRESS: 0.0.0.0
+      STREAMLIT_CLIENT_SHOW_ERROR_DETAILS: "true"
+      API_URL: http://backend:8000
+      DOCKER_ENV: "true"
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+    volumes:
+      - ./frontend:/app
+      - pip_cache:/root/.cache/pip
+    working_dir: /app
+    restart: unless-stopped
+
+# Named volumes for persistent storage & caching
+volumes:
+  postgres_data:
+    driver: local
+  mongodb_data:
+    driver: local
+  pip_cache:
+    driver: local
+
+networks:
+  default:
+    name: mrs_network
