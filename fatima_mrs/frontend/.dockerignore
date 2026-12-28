@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+.pytest_cache/
+node_modules/
+.streamlit/
+.env
+.venv
+venv/
+.DS_Store
+.git
+.gitignore
+*.md
+README.md
+.dockerignore
+Dockerfile
