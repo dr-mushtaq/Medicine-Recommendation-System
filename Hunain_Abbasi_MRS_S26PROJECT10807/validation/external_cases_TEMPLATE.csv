@@ -1,0 +1,2 @@
+case_id,symptoms,age_group,sex,pregnancy,duration_days,severity,clinician_label,clinician_urgency,serious_condition
+EXAMPLE-001,"fever; cough; sore throat",Adult,Female,No,3,Moderate,Influenza,routine,0

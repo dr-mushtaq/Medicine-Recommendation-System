@@ -1,0 +1,10 @@
+# Privacy and data handling
+
+- **Processing location:** messages are processed by the application server. Streamlit session state is held server-side for the lifetime of the session; it is not browser-local storage.
+- **Application persistence:** the application does not intentionally persist conversation text in its database layer. Session state is discarded when the session ends or resets.
+- **Infrastructure caveat:** hosting providers, reverse proxies, process managers, and platform logs may have their own operational logging and retention. Operators must configure and disclose those practices.
+- **Logs:** JSON logs use an allow-list of non-identifying operational fields (route, tier, latency, status, counts). Message text, symptoms, medications, conditions, and free-form strings are dropped by construction (`src/ops.py`).
+- **Analytics:** the Streamlit app enables aggregate operational analytics by default; set `MEDIGUIDE_ANALYTICS=0` to opt out. The standalone API remains off unless its environment sets `MEDIGUIDE_ANALYTICS=1`. Prediction records contain an hourly timestamp, model route, coarse strength bucket, evidence tier, and latency only; feedback records contain only the rating and UTC date. Neither includes message text, symptoms, medicine names, condition names, or user identifiers. Both stores expire records after `MEDIGUIDE_ANALYTICS_RETENTION_DAYS` (30 days by default). The in-app dashboard displays daily counts, route/tier/strength totals, average/p95 latency, and aggregate thumbs-up/down totals.
+- **No accounts or stored user state:** the current product has no authentication or persistent patient records. Do not add persistent records without authentication, authorization, encryption at rest, retention controls, deletion workflows, and a documented threat model.
+- **PII filtering:** free-text identifier scrubbing is best-effort and cannot guarantee removal. Do not enter names, phone numbers, addresses, dates of birth, or record numbers.
+- **Downloads:** generated on demand. Users should review exported content before sharing it.

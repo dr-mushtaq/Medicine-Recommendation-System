@@ -1,0 +1,5 @@
+# Optional TensorFlow ranker runtime. A compatible trained artifact is required;
+# installing TensorFlow does not train the model. Hugging Face NLP is included
+# in the standard requirements and enabled by default.
+-r requirements.txt
+tensorflow==2.20.0

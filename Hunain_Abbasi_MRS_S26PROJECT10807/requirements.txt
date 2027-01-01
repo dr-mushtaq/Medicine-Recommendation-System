@@ -1,0 +1,20 @@
+# MediGuide runtime dependencies for the Streamlit app and optional FastAPI service.
+# Install this file for a standard, lightweight local run.
+#
+# Neural NLP (torch + transformers) is an optional add-on in requirements-nlp.txt.
+# TensorFlow is an optional add-on in requirements-ml.txt.
+# XGBoost is only needed by the optional training extra.
+#
+# Streamlit releases after 1.40 can require a newer Starlette than FastAPI 0.115
+# permits, causing an import error during startup. Keep this runtime pair aligned.
+streamlit==1.40.2
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.8.0
+scipy>=1.13.0
+joblib==1.4.2
+rapidfuzz==3.10.1
+pillow>=10.0.0
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic>=2.0,<3.0

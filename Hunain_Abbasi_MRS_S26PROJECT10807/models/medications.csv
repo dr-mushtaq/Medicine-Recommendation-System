@@ -1,0 +1,648 @@
+Disease,Medication
+Common cold,"['Supportive care', 'Saline nasal rinse', 'Paracetamol for discomfort if age-appropriate']"
+Seasonal allergic rhinitis,"['Non-sedating antihistamines (educational)', 'Intranasal corticosteroid spray (educational)']"
+Acute viral pharyngitis,"['Supportive care', 'Paracetamol or ibuprofen if appropriate for age']"
+Acute bronchitis,"['Supportive care', 'Inhaled bronchodilator only if clinician-directed']"
+Acute gastroenteritis,"['Oral rehydration solution', 'Antiemetics only if clinician-directed']"
+Gastroesophageal reflux (GERD),"['Antacids', 'H2 blockers or PPIs only as advised by a clinician']"
+Migraine,"['Simple analgesics if appropriate', 'Specific migraine therapies only if prescribed']"
+Tension-type headache,['Paracetamol or ibuprofen if appropriate']
+Urinary tract infection,['Antibiotics only if prescribed after clinical assessment']
+Acute cystitis,['Antibiotics only if prescribed']
+Contact dermatitis,"['Emollients', 'Topical corticosteroid only if clinician-advised']"
+Acne vulgaris,['Topical benzoyl peroxide / retinoids as directed by a clinician']
+Atopic eczema flare,"['Emollients', 'Topical anti-inflammatories only if prescribed']"
+Musculoskeletal back strain,"['Simple analgesics if appropriate', 'Avoid prolonged bed rest']"
+Tension / mechanical neck pain,['Simple analgesics if appropriate']
+Osteoarthritis (symptomatic),"['Topical or oral analgesics if appropriate', 'Other therapies only clinician-directed']"
+Mild anxiety symptoms,"['Psychological therapies preferred first-line in many cases', 'Medicines only if prescribed']"
+Insomnia (symptom pattern),"['Address underlying cause', 'Hypnotics only short-term if prescribed']"
+Constipation,['Osmotic laxatives only as advised']
+Irritable bowel pattern,['Symptomatic therapies only if clinician-directed']
+Mild dehydration,['Oral rehydration solution']
+Conjunctivitis (likely viral/allergic),"['Lubricating drops', 'Other drops only if prescribed']"
+Otitis media (possible),"['Analgesia if appropriate', 'Antibiotics only if clinician decides they are indicated']"
+Sinusitis (acute),"['Supportive care', 'Antibiotics only for selected bacterial cases as judged by a clinician']"
+Asthma exacerbation (possible),['Inhaled bronchodilator / preventer only as prescribed']
+Pneumonia (possible — seek care),['Antibiotics / antivirals only if prescribed after assessment']
+Type 2 diabetes symptoms (possible),"['Lifestyle measures', 'Medicines only if prescribed after diagnosis']"
+Hypertension-related symptoms (nonspecific),['Antihypertensives only if prescribed']
+Possible cardiac chest pain — seek emergency care,['Emergency medical care only']
+Possible meningitis features — seek emergency care,['Emergency medical care only']
+Addison's Disease,['Therapies only as prescribed after a clinical evaluation']
+Cushing's Syndrome,['Therapies only as prescribed after a clinical evaluation']
+Pheochromocytoma,['Therapies only as prescribed after a clinical evaluation']
+Acromegaly,['Therapies only as prescribed after a clinical evaluation']
+Hyperprolactinemia,['Therapies only as prescribed after a clinical evaluation']
+Hypoparathyroidism,['Therapies only as prescribed after a clinical evaluation']
+Hyperparathyroidism,['Therapies only as prescribed after a clinical evaluation']
+Diabetic Ketoacidosis,['Therapies only as prescribed after a clinical evaluation']
+Hashimoto's Thyroiditis,['Therapies only as prescribed after a clinical evaluation']
+Graves' Disease,['Therapies only as prescribed after a clinical evaluation']
+Prostate Cancer,['Therapies only as prescribed after a clinical evaluation']
+Lung Cancer,['Therapies only as prescribed after a clinical evaluation']
+Brain Tumor,['Therapies only as prescribed after a clinical evaluation']
+Pancreatic Cancer,['Therapies only as prescribed after a clinical evaluation']
+Hepatocellular Carcinoma,['Therapies only as prescribed after a clinical evaluation']
+Leukemia,['Therapies only as prescribed after a clinical evaluation']
+Hodgkin Lymphoma,['Therapies only as prescribed after a clinical evaluation']
+Non-Hodgkin Lymphoma,['Therapies only as prescribed after a clinical evaluation']
+Multiple Myeloma,['Therapies only as prescribed after a clinical evaluation']
+Melanoma,['Therapies only as prescribed after a clinical evaluation']
+Basal Cell Carcinoma,['Therapies only as prescribed after a clinical evaluation']
+Squamous Cell Carcinoma,['Therapies only as prescribed after a clinical evaluation']
+Thyroid Cancer,['Therapies only as prescribed after a clinical evaluation']
+Cervical Cancer,['Therapies only as prescribed after a clinical evaluation']
+Ovarian Cancer,['Therapies only as prescribed after a clinical evaluation']
+Sarcoidosis,['Therapies only as prescribed after a clinical evaluation']
+Granulomatosis with Polyangiitis,['Therapies only as prescribed after a clinical evaluation']
+Microscopic Polyangiitis,['Therapies only as prescribed after a clinical evaluation']
+Behcet's Disease,['Therapies only as prescribed after a clinical evaluation']
+Ankylosing Spondylitis,['Therapies only as prescribed after a clinical evaluation']
+Psoriatic Arthritis,['Therapies only as prescribed after a clinical evaluation']
+Reactive Arthritis,['Therapies only as prescribed after a clinical evaluation']
+Polymyalgia Rheumatica,['Therapies only as prescribed after a clinical evaluation']
+Gout,['Therapies only as prescribed after a clinical evaluation']
+Pseudogout,['Therapies only as prescribed after a clinical evaluation']
+Polymyositis,['Therapies only as prescribed after a clinical evaluation']
+Dermatomyositis,['Therapies only as prescribed after a clinical evaluation']
+Scleroderma (Systemic Sclerosis),['Therapies only as prescribed after a clinical evaluation']
+Mixed Connective Tissue Disease,['Therapies only as prescribed after a clinical evaluation']
+Sjogren's Syndrome,['Therapies only as prescribed after a clinical evaluation']
+Cholera,['Therapies only as prescribed after a clinical evaluation']
+Typhoid Fever,['Therapies only as prescribed after a clinical evaluation']
+Diphtheria,['Therapies only as prescribed after a clinical evaluation']
+Pertussis (Whooping Cough),['Therapies only as prescribed after a clinical evaluation']
+Measles,['Therapies only as prescribed after a clinical evaluation']
+Rubella,['Therapies only as prescribed after a clinical evaluation']
+Mumps,['Therapies only as prescribed after a clinical evaluation']
+Varicella (Chickenpox),['Therapies only as prescribed after a clinical evaluation']
+Mononucleosis (EBV),['Therapies only as prescribed after a clinical evaluation']
+Cytomegalovirus Infection,['Therapies only as prescribed after a clinical evaluation']
+Toxoplasmosis,['Therapies only as prescribed after a clinical evaluation']
+Legionnaires' Disease,['Therapies only as prescribed after a clinical evaluation']
+COVID-19,['Therapies only as prescribed after a clinical evaluation']
+Rabies,['Therapies only as prescribed after a clinical evaluation']
+Tetanus,['Therapies only as prescribed after a clinical evaluation']
+Benign Prostatic Hyperplasia,['Therapies only as prescribed after a clinical evaluation']
+Testicular Torsion,['Therapies only as prescribed after a clinical evaluation']
+Epididymitis,['Therapies only as prescribed after a clinical evaluation']
+Pelvic Inflammatory Disease,['Therapies only as prescribed after a clinical evaluation']
+Endometriosis,['Therapies only as prescribed after a clinical evaluation']
+Polycystic Ovary Syndrome,['Therapies only as prescribed after a clinical evaluation']
+Uterine Fibroids,['Therapies only as prescribed after a clinical evaluation']
+Preeclampsia,['Therapies only as prescribed after a clinical evaluation']
+Ectopic Pregnancy,['Therapies only as prescribed after a clinical evaluation']
+Urinary Tract Infection (Adult),['Therapies only as prescribed after a clinical evaluation']
+Pyelonephritis,['Therapies only as prescribed after a clinical evaluation']
+Acute Kidney Injury,['Therapies only as prescribed after a clinical evaluation']
+Rosacea,['Therapies only as prescribed after a clinical evaluation']
+Seborrheic Dermatitis,['Therapies only as prescribed after a clinical evaluation']
+Pemphigus Vulgaris,['Therapies only as prescribed after a clinical evaluation']
+Bullous Pemphigoid,['Therapies only as prescribed after a clinical evaluation']
+Stevens-Johnson Syndrome,['Therapies only as prescribed after a clinical evaluation']
+Erythema Multiforme,['Therapies only as prescribed after a clinical evaluation']
+Cellulitis,['Therapies only as prescribed after a clinical evaluation']
+Impetigo,['Therapies only as prescribed after a clinical evaluation']
+Psoriasis,['Therapies only as prescribed after a clinical evaluation']
+Vitiligo,['Therapies only as prescribed after a clinical evaluation']
+Sleep Apnea,['Therapies only as prescribed after a clinical evaluation']
+Restless Legs Syndrome,['Therapies only as prescribed after a clinical evaluation']
+Fibromyalgia,['Therapies only as prescribed after a clinical evaluation']
+Chronic Fatigue Syndrome,['Therapies only as prescribed after a clinical evaluation']
+Tension Headache,['Therapies only as prescribed after a clinical evaluation']
+Cluster Headache,['Therapies only as prescribed after a clinical evaluation']
+Bell's Palsy,['Therapies only as prescribed after a clinical evaluation']
+Abdominal Hernia,['Therapies only as prescribed after a clinical evaluation']
+Abdominal Injury,['Emergency medical care only']
+abscess,['Therapies only as prescribed after a clinical evaluation']
+Abscess of Nose,['Therapies only as prescribed after a clinical evaluation']
+Abscess of the Lung,['Therapies only as prescribed after a clinical evaluation']
+Achalasia,['Therapies only as prescribed after a clinical evaluation']
+acid reflux,"['Antacids', 'H2 blockers or PPIs only as advised by a clinician']"
+Acinic cell carcinoma,['Therapies only as prescribed after a clinical evaluation']
+Acoustic Neuroma,['Therapies only as prescribed after a clinical evaluation']
+Actinic Keratosis,['Therapies only as prescribed after a clinical evaluation']
+Acute Bronchospasm,['Inhaled bronchodilator / preventer only as prescribed']
+Acute Glaucoma,['Emergency medical care only']
+Acute Otitis Media,"['Analgesia if appropriate', 'Antibiotics only if clinician decides they are indicated']"
+Acute Pancreatitis,"['Hospital-based supportive care', 'Pain relief only as directed by a clinician']"
+acute renal failure,['Therapies only as prescribed after a clinical evaluation']
+Acute Sinusitis,"['Supportive care', 'Antibiotics only for selected bacterial cases as judged by a clinician']"
+Adenoid cystic carcinoma,['Therapies only as prescribed after a clinical evaluation']
+Adrenal Cancer,['Therapies only as prescribed after a clinical evaluation']
+Adrenal Tumor,['Therapies only as prescribed after a clinical evaluation']
+alcohol intoxication,['Emergency medical care only']
+Alcohol Use Disorder,['Treatment only through a clinician or addiction specialist']
+alcoholism,['Treatment only through a clinician or addiction specialist']
+Alopecia,['Topical or oral therapies only if prescribed after assessment']
+Alpha-1 Antitrypsin Deficiency,['Therapies only as prescribed after a clinical evaluation']
+alzheimer's disease,"['Supportive care and safety planning', 'Symptomatic medicines only if prescribed by a specialist']"
+Amyloidosis,['Therapies only as prescribed after a clinical evaluation']
+Anal Fissure,"['High-fibre diet and hydration', 'Topical therapies only if clinician-advised']"
+anaphylaxis,['Emergency medical care only']
+anemia,"['Treat the underlying cause', 'Iron or other supplements only after testing and clinician advice']"
+Anemia due to Chronic Kidney Disease,['Therapies only as prescribed after a clinical evaluation']
+Anemia due to Malignancy,['Therapies only as prescribed after a clinical evaluation']
+Anemia of Chronic Disease,['Therapies only as prescribed after a clinical evaluation']
+aneurysm,['Emergency medical care only']
+angina,"['Emergency medical care for new or severe chest pain', 'Heart medicines only if prescribed']"
+Angle-Closure Glaucoma,['Emergency medical care only']
+Anorexia Nervosa,"['Specialist-led psychological and nutritional care', 'Medicines only if prescribed for associated conditions']"
+Antihypertensives Poisoning,"['Emergency medical care only', 'Poison control / emergency services advice']"
+Antimicrobial Drugs Poisoning,"['Emergency medical care only', 'Poison control / emergency services advice']"
+Anxiety,"['Psychological therapies preferred first-line in many cases', 'Medicines only if prescribed']"
+Anxiety Disorder,"['Psychological therapies preferred first-line in many cases', 'Medicines only if prescribed']"
+aphasia,"['Speech and language therapy', 'Medicines only for the underlying cause as directed by a clinician']"
+Aplastic Anemia,['Therapies only as prescribed after a clinical evaluation']
+appendicitis,['Emergency medical care only']
+arrhythmia,['Rhythm or rate-control therapies only as prescribed by a clinician']
+arthritis,"['Topical or oral analgesics if appropriate', 'Other therapies only clinician-directed']"
+asthma,['Inhaled bronchodilator / preventer only as prescribed']
+Astigmatism,['Corrective lenses or procedures as advised by an eye-care professional']
+Atelectasis,"['Breathing exercises and supportive care', 'Treat the underlying cause as directed by a clinician']"
+atopic dermatitis,"['Emollients', 'Topical anti-inflammatories only if prescribed']"
+atrial fibrillation,['Rhythm or rate-control therapies only as prescribed by a clinician']
+Atrophic vaginitis,"['Vaginal moisturisers', 'Topical hormonal therapy only if prescribed']"
+Attention Deficit Hyperactivity Disorder (ADHD),"['Behavioural and educational support', 'Medicines only if prescribed by a specialist']"
+Autism,"['Behavioural and educational support', 'Medicines only if prescribed by a specialist']"
+Avoidant/Restrictive Food Intake Disorder (ARFID),"['Specialist-led psychological and nutritional care', 'Medicines only if prescribed for associated conditions']"
+Bacterial Vaginosis,['Antibiotics only if prescribed after assessment']
+Balanitis,"['Gentle hygiene', 'Topical therapies only if clinician-advised']"
+bed bug bite,"['Cooling / soothing measures', 'Topical or oral antihistamine only if appropriate']"
+Bell Palsy,['Therapies only as prescribed after a clinical evaluation']
+Benign Kidney Cyst,"['Usually monitoring only', 'Treatment only if clinician-directed']"
+Benzodiazepine Use Disorder,['Treatment only through a clinician or addiction specialist']
+Binge Eating Disorder,"['Specialist-led psychological and nutritional care', 'Medicines only if prescribed for associated conditions']"
+bipolar disorder,"['Psychological therapies', 'Medicines only if prescribed by a mental health clinician']"
+bladder cancer,['Therapies only as prescribed after a clinical evaluation']
+Bladder Disorder,['Therapies only as prescribed after a clinical evaluation']
+Bone Cancer,['Therapies only as prescribed after a clinical evaluation']
+bone fracture,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+bone infection,['Antibiotics and surgical care only as directed by a clinician']
+Bone Spur of the Calcaneus,"['Simple analgesics if appropriate', 'Supportive footwear / physiotherapy as advised']"
+borderline personality disorder,"['Psychological therapies', 'Medicines only if prescribed by a mental health clinician']"
+breast cancer,['Therapies only as prescribed after a clinical evaluation']
+bronchitis,"['Supportive care', 'Inhaled bronchodilator only if clinician-directed']"
+Bulimia Nervosa,"['Specialist-led psychological and nutritional care', 'Medicines only if prescribed for associated conditions']"
+burn,"['Cool running water and first aid', 'Analgesia if appropriate', 'Medical care for significant burns']"
+Bursitis,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Candidiasis,['Antifungal treatment only as advised by a clinician or pharmacist']
+Cannabis Use Disorder,['Treatment only through a clinician or addiction specialist']
+Carbon Monoxide Poisoning,"['Emergency medical care only', 'Poison control / emergency services advice']"
+Carcinoid Tumor,['Therapies only as prescribed after a clinical evaluation']
+cardiac arrest,['Emergency medical care only']
+cardiomyopathy,['Heart medicines only as prescribed by a clinician']
+carpal tunnel syndrome,"['Simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+Cat Scratch Disease,"['Supportive care', 'Antivirals only if clinician-directed']"
+cataracts,['No medicine corrects cataracts; surgical assessment by an eye specialist']
+celiac disease,['Strict gluten-free diet under clinician or dietitian guidance']
+cervical radiculopathy,"['Simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+Chagas Disease,['Therapies only as prescribed after a clinical evaluation']
+Chalazion,"['Warm compresses', 'Other therapies only if clinician-directed']"
+Chancroid,['Antimicrobials only if prescribed after testing']
+chicken pox,['Therapies only as prescribed after a clinical evaluation']
+Chickenpox,['Therapies only as prescribed after a clinical evaluation']
+chlamydia,['Antimicrobials only if prescribed after testing']
+cholangiocarcinoma,['Therapies only as prescribed after a clinical evaluation']
+cholecystitis,['Pain relief and further management only as directed by a clinician']
+Choledocholithiasis,['Pain relief and further management only as directed by a clinician']
+Cholesteatoma,['Therapies only as prescribed after a clinical evaluation']
+Chondrosarcoma,['Therapies only as prescribed after a clinical evaluation']
+Chordoma,['Therapies only as prescribed after a clinical evaluation']
+Choriocarcinoma,['Therapies only as prescribed after a clinical evaluation']
+Chorioretinitis,"['Urgent eye assessment', 'Eye drops only if prescribed']"
+Chronic Glaucoma,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+Chronic Headache,"['Simple analgesics if appropriate', 'Specific migraine therapies only if prescribed']"
+Chronic Inflammatory Demyelinating Polyneuropathy (CIDP),['Therapies only as prescribed after a clinical evaluation']
+chronic kidney disease,['Therapies only as prescribed after a clinical evaluation']
+Chronic Knee Pain,"['Simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+Chronic Migraine,"['Simple analgesics if appropriate', 'Specific migraine therapies only if prescribed']"
+chronic obstructive pulmonary disease,"['Inhaled therapies only as prescribed', 'Smoking-cessation support']"
+Chronic Otitis Media,['Therapies only as prescribed after a clinical evaluation']
+chronic pain,"['Multimodal pain management plan', 'Medicines only if prescribed']"
+Chronic Rheumatic Fever,['Therapies only as prescribed after a clinical evaluation']
+Chronic Sinusitis,"['Supportive care', 'Antibiotics only for selected bacterial cases as judged by a clinician']"
+Cirrhosis,['Therapies only as prescribed after a clinical evaluation']
+cirrhosis of the liver,['Therapies only as prescribed after a clinical evaluation']
+Coagulation (Bleeding) Disorder,['Therapies only as prescribed after a clinical evaluation']
+Cold Sore,"['Antivirals only if prescribed', 'Symptom relief if appropriate']"
+colon cancer,['Therapies only as prescribed after a clinical evaluation']
+Colonic Polyp,['Therapies only as prescribed after a clinical evaluation']
+Colorectal Cancer,['Therapies only as prescribed after a clinical evaluation']
+Complex Regional Pain Syndrome,['Therapies only as prescribed after a clinical evaluation']
+Complex Regional Pain Syndrome (CRPS),['Therapies only as prescribed after a clinical evaluation']
+concussion,"['Rest and gradual return to activity', 'Simple analgesics if appropriate', 'Emergency care if symptoms worsen']"
+Conductive Hearing Loss,['Hearing assessment by an audiologist or ENT clinician']
+Congenital Glaucoma,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+Congenital rubella,['Therapies only as prescribed after a clinical evaluation']
+congestive heart failure,['Heart medicines only as prescribed by a clinician']
+Conjunctivitis,"['Supportive care', 'Conjunctival lubricating drops', 'Other drops only if prescribed']"
+Conjunctivitis due to Allergy,"['Supportive care', 'Conjunctival lubricating drops', 'Other drops only if prescribed']"
+Conversion Disorder,"['Psychological therapies', 'Medicines only if prescribed by a mental health clinician']"
+Cornea Infection,"['Urgent eye assessment', 'Eye drops only if prescribed']"
+Corneal Abrasion,"['Urgent eye assessment', 'Eye drops only if prescribed']"
+Corneal Disorder,"['Urgent eye assessment', 'Eye drops only if prescribed']"
+coronary artery disease,"['Lifestyle measures', 'Medicines only if prescribed']"
+Coronary Atherosclerosis,"['Lifestyle measures', 'Medicines only if prescribed']"
+Cranial Nerve Palsy,['Therapies only as prescribed after a clinical evaluation']
+Craniopharyngioma,['Therapies only as prescribed after a clinical evaluation']
+crohn's disease,['Therapies only as prescribed after a clinical evaluation']
+Crushing Injury,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Cryptococcosis,['Therapies only as prescribed after a clinical evaluation']
+Cryptorchidism,['Surgical assessment by a paediatric specialist']
+Cyst of the Eyelid,"['Warm compresses', 'Other therapies only if clinician-directed']"
+Cystic Fibrosis,['Therapies only as prescribed after a clinical evaluation']
+deep vein thrombosis,['Anticoagulants only if prescribed after urgent assessment']
+dementia,"['Supportive care and safety planning', 'Symptomatic medicines only if prescribed by a specialist']"
+Dengue Fever,['Therapies only as prescribed after a clinical evaluation']
+Dental Caries,"['Dental assessment', 'Fluoride or antiseptic products as advised by a dentist']"
+Depression,"['Psychological therapies preferred first-line in many cases', 'Antidepressants only if prescribed']"
+Dermatitis due to Sun Exposure,"['Cooling measures and sun protection', 'Topical treatment only if clinician-advised']"
+Diabetic Kidney Disease,['Therapies only as prescribed after a clinical evaluation']
+Diabetic retinopathy,['Therapies only as prescribed after a clinical evaluation']
+Dislocation of the Ankle,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Dislocation of the Elbow,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Dislocation of the Patella,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+diverticulitis,"['Supportive care', 'Antivirals only if clinician-directed']"
+diverticulosis,['High-fibre diet as advised by a clinician']
+Drug Abuse (Barbiturates),['Treatment only through a clinician or addiction specialist']
+Drug Abuse (Cocaine),['Treatment only through a clinician or addiction specialist']
+Drug Abuse (Methamphetamine),['Treatment only through a clinician or addiction specialist']
+Drug Reaction,"['Stop a suspected medicine only on clinician or pharmacist advice', 'Emergency care for severe reactions']"
+drug withdrawal,['Medically supervised withdrawal management only']
+Dry Skin,['Emollients']
+Dysthymic Disorder,"['Psychological therapies preferred first-line in many cases', 'Antidepressants only if prescribed']"
+Ebola,['Therapies only as prescribed after a clinical evaluation']
+Eczema,"['Emollients', 'Topical anti-inflammatories only if prescribed']"
+Edward Syndrome,"['Supportive and multidisciplinary care', 'Medicines only for specific problems if prescribed']"
+Emphysema,"['Inhaled therapies only as prescribed', 'Smoking-cessation support']"
+Empyema,['Therapies only as prescribed after a clinical evaluation']
+encephalitis,['Emergency medical care only']
+encephalopathy,['Therapies only as prescribed after a clinical evaluation']
+endometrial cancer,['Therapies only as prescribed after a clinical evaluation']
+Endophthalmitis,['Emergency medical care only']
+Ependymoma,['Therapies only as prescribed after a clinical evaluation']
+epilepsy,['Therapies only as prescribed after a clinical evaluation']
+Erectile Dysfunction,['Medicines only if prescribed after assessment']
+esophageal cancer,['Therapies only as prescribed after a clinical evaluation']
+Esophageal Varices,['Emergency medical care only']
+Ethylene glycol poisoning-1,"['Emergency medical care only', 'Poison control / emergency services advice']"
+Ethylene glycol poisoning-2,"['Emergency medical care only', 'Poison control / emergency services advice']"
+Ethylene glycol poisoning-3,"['Emergency medical care only', 'Poison control / emergency services advice']"
+Ewing Sarcoma,['Therapies only as prescribed after a clinical evaluation']
+Exfoliation Glaucoma,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+Extrapyramidal Effect of Drugs,['Review of the causative medicine by the prescriber only']
+Eye alignment disorder,"['Glasses, patching or surgery only as advised by an eye specialist']"
+Fallopian Tube Cancer,['Therapies only as prescribed after a clinical evaluation']
+Fat Embolism,['Emergency medical care only']
+Female Infertility of Unknown Cause,['Therapies only as prescribed after a clinical evaluation']
+Fetal Alcohol Syndrome,"['Supportive and multidisciplinary care', 'Medicines only for specific problems if prescribed']"
+fibroids,['Therapies only as prescribed after a clinical evaluation']
+Flat Feet,"['Simple analgesics if appropriate', 'Supportive footwear / physiotherapy as advised']"
+Food Allergy,"['Avoid trigger foods', 'Emergency action plan only if prescribed']"
+Foreign Body in the Gastrointestinal Tract,['Emergency medical care only']
+Foreign Body in the Throat,['Emergency medical care only']
+Fracture,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Fracture of the Arm,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Fracture of the Neck,['Emergency medical care only']
+Fracture of the Patella,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Fracture of the Rib,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Fracture of the Shoulder,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Fungal Infection of the Skin,['Antifungal treatment only as advised by a clinician or pharmacist']
+gallstones,['Pain relief and further management only as directed by a clinician']
+gastritis,"['Antacids', 'H2 blockers or PPIs only as advised by a clinician']"
+Gastroenteritis (Stomach Flu),"['Oral rehydration solution', 'Antiemetics only if clinician-directed']"
+Gastroesophageal Reflux Disease (GERD),"['Antacids', 'H2 blockers or PPIs only as advised by a clinician']"
+Gastrointestinal Hemorrhage,['Emergency medical care only']
+gastroparesis,['Therapies only as prescribed after a clinical evaluation']
+Genital Herpes,"['Antivirals only if prescribed', 'Symptom relief if appropriate']"
+GERD,"['Antacids', 'H2 blockers or PPIs only as advised by a clinician']"
+Gestational Cholestasis,['Therapies only as prescribed after a clinical evaluation']
+Gestational Diabetes,['Therapies only as prescribed after a clinical evaluation']
+Gestational Hypertension,['Therapies only as prescribed after a clinical evaluation']
+Gestational Trophoblastic Disease,['Therapies only as prescribed after a clinical evaluation']
+glaucoma,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+Glioblastoma,['Therapies only as prescribed after a clinical evaluation']
+Glucocorticoid Deficiency,['Therapies only as prescribed after a clinical evaluation']
+goiter,['Therapies only as prescribed after a clinical evaluation']
+Gonorrhea,['Antimicrobials only if prescribed after testing']
+groin hernia,['Therapies only as prescribed after a clinical evaluation']
+Gum Disease,"['Dental assessment', 'Fluoride or antiseptic products as advised by a dentist']"
+Hallucinogen Use Disorder,['Treatment only through a clinician or addiction specialist']
+Hashimoto Thyroiditis,['Therapies only as prescribed after a clinical evaluation']
+Head and Neck Cancer,['Therapies only as prescribed after a clinical evaluation']
+Headache after lumbar puncture,['Therapies only as prescribed after a clinical evaluation']
+heart attack,['Emergency medical care only']
+Heart Block,['Heart medicines only as prescribed by a clinician']
+Heart Failure,['Heart medicines only as prescribed by a clinician']
+Hemarthrosis,['Therapies only as prescribed after a clinical evaluation']
+Hemochromatosis,['Therapies only as prescribed after a clinical evaluation']
+Hemolytic Anemia,['Therapies only as prescribed after a clinical evaluation']
+Hemophilia,['Therapies only as prescribed after a clinical evaluation']
+Hemorrhoids,"['Fibre and fluids', 'Topical therapies only if appropriate']"
+Hepatic Encephalopathy,['Emergency medical care only']
+Hepatitis,['Therapies only as prescribed after a clinical evaluation']
+hepatitis a,['Therapies only as prescribed after a clinical evaluation']
+hepatitis b,['Therapies only as prescribed after a clinical evaluation']
+hepatitis c,['Therapies only as prescribed after a clinical evaluation']
+Hepatitis due to a Toxin,['Therapies only as prescribed after a clinical evaluation']
+Herpangina,"['Supportive care', 'Simple analgesics if appropriate']"
+Herpes Simplex,"['Antivirals only if prescribed', 'Symptom relief if appropriate']"
+hiatal hernia,"['Antacids', 'H2 blockers or PPIs only as advised by a clinician']"
+high blood pressure,['Antihypertensives only if prescribed']
+high cholesterol,"['Lifestyle measures', 'Lipid-lowering medicines only if prescribed']"
+Hirschsprung Disease,['Therapies only as prescribed after a clinical evaluation']
+Hirsutism,['Therapies only as prescribed after a clinical evaluation']
+hiv/aids,['Therapies only as prescribed after a clinical evaluation']
+hives,"['Non-sedating antihistamines (educational)', 'Trigger avoidance']"
+HPV Infection,['Topical or procedural treatments only as advised by a clinician']
+Huntington Disease,"['Supportive and multidisciplinary care', 'Medicines only for specific problems if prescribed']"
+Hydrocele of the Testicle,['Therapies only as prescribed after a clinical evaluation']
+Hydrocephalus,['Therapies only as prescribed after a clinical evaluation']
+Hydronephrosis,['Therapies only as prescribed after a clinical evaluation']
+Hypercalcemia,['Correction of the underlying cause under clinician supervision']
+Hypercholesterolemia,"['Lifestyle measures', 'Lipid-lowering medicines only if prescribed']"
+Hyperemesis Gravidarum,['Therapies only as prescribed after a clinical evaluation']
+Hypergammaglobulinemia,['Therapies only as prescribed after a clinical evaluation']
+Hyperhidrosis,"['Antiperspirants', 'Other therapies only if clinician-directed']"
+Hyperkalemia,['Emergency medical care only']
+Hyperopia,['Corrective lenses or procedures as advised by an eye-care professional']
+Hyperosmotic Hyperketotic State,['Emergency medical care only']
+Hypertension,['Antihypertensives only if prescribed']
+Hypertensive Heart Disease,['Heart medicines only as prescribed by a clinician']
+hyperthyroidism,['Therapies only as prescribed after a clinical evaluation']
+Hypertrophic Obstructive Cardiomyopathy (HOCM),['Heart medicines only as prescribed by a clinician']
+Hypocalcemia,['Correction of the underlying cause under clinician supervision']
+hypoglycemia,"['Fast-acting carbohydrate if the person is alert and able to swallow', 'Emergency care if severe']"
+hyponatremia,['Correction of the underlying cause under clinician supervision']
+Hypospadias,['Surgical assessment by a paediatric specialist']
+hypothyroidism,['Thyroid hormone replacement only as prescribed']
+Idiopathic Absence of Menstruation,['Therapies only as prescribed after a clinical evaluation']
+Idiopathic Nonmenstrual Bleeding,['Therapies only as prescribed after a clinical evaluation']
+Idiopathic Thrombocytopenic Purpura,['Therapies only as prescribed after a clinical evaluation']
+Impulse Control Disorder,"['Psychological therapies', 'Medicines only if prescribed by a mental health clinician']"
+Indigestion,"['Antacids', 'H2 blockers or PPIs only as advised by a clinician']"
+Induced Abortion,['Therapies only as prescribed after a clinical evaluation']
+Infection of Open Wound,"['Wound care', 'Antibiotics only if clinician-directed']"
+Infertility,['Therapies only as prescribed after a clinical evaluation']
+Influenza,"['Supportive care', 'Antivirals only if clinician-directed']"
+Influenza (Flu),"['Supportive care', 'Antivirals only if clinician-directed']"
+Injury to Internal Organ,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Injury to the Finger,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Injury to the Leg,"['Immobilisation and orthopaedic assessment', 'Analgesia as directed by a clinician']"
+Insect Bites,"['Cooling / soothing measures', 'Topical or oral antihistamine only if appropriate']"
+insect bites and stings,"['Cooling / soothing measures', 'Topical or oral antihistamine only if appropriate']"
+Insulin Overdose,"['Emergency medical care only', 'Poison control / emergency services advice']"
+Intertrigo,"['Keep the area clean and dry', 'Topical antifungal or other treatment only if advised']"
+Intestinal Malabsorption,['Therapies only as prescribed after a clinical evaluation']
+Intracranial Abscess,['Emergency medical care only']
+Intracranial Hemorrhage,['Emergency medical care only']
+iron deficiency anemia,"['Treat the underlying cause', 'Iron or other supplements only after testing and clinician advice']"
+irritable bowel syndrome,['Symptomatic therapies only if clinician-directed']
+Ischemia of the Bowel,['Emergency medical care only']
+Juvenile Rheumatoid Arthritis,['Therapies only as prescribed after a clinical evaluation']
+Kaposi's Sarcoma,['Therapies only as prescribed after a clinical evaluation']
+Kidney Cancer,['Therapies only as prescribed after a clinical evaluation']
+Kidney Failure,['Therapies only as prescribed after a clinical evaluation']
+kidney infection,['Therapies only as prescribed after a clinical evaluation']
+kidney stone,"['Fluids and simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+Kidney Stones,"['Fluids and simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+Labyrinthitis,['Symptomatic medicines only if clinician-directed']
+Lateral Epicondylitis (Tennis Elbow),"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Lead Poisoning,"['Remove the source of exposure', 'Chelation or other treatment only by a specialist']"
+Leishmaniasis,['Therapies only as prescribed after a clinical evaluation']
+Lice,['Medicated lotions only as per the product label or pharmacist advice']
+liver cancer,['Therapies only as prescribed after a clinical evaluation']
+low back pain,"['Simple analgesics if appropriate', 'Avoid prolonged bed rest']"
+Low-Tension Glaucoma,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+Ludwig's angina,['Emergency medical care only']
+Lung Contusion,['Therapies only as prescribed after a clinical evaluation']
+lupus,['Therapies only as prescribed after a clinical evaluation']
+lyme disease,['Therapies only as prescribed after a clinical evaluation']
+Lymphedema,"['Compression and skin care', 'Other therapies only clinician-directed']"
+Lymphoma,['Therapies only as prescribed after a clinical evaluation']
+Macular Degeneration,['Therapies only as prescribed after a clinical evaluation']
+Magnesium Deficiency,"['Dietary correction', 'Supplements only as advised after testing']"
+major depression,"['Psychological therapies preferred first-line in many cases', 'Antidepressants only if prescribed']"
+Malaria,['Therapies only as prescribed after a clinical evaluation']
+Marijuana Abuse,['Treatment only through a clinician or addiction specialist']
+Mastoiditis,['Emergency medical care only']
+Medulloblastoma,['Therapies only as prescribed after a clinical evaluation']
+Meniere Disease,['Symptomatic medicines only if clinician-directed']
+Meningioma,['Therapies only as prescribed after a clinical evaluation']
+meningitis,['Emergency medical care only']
+Menopause,"['Lifestyle measures', 'Hormonal or other therapies only if prescribed']"
+Mesothelioma,['Therapies only as prescribed after a clinical evaluation']
+middle ear infection,"['Analgesia if appropriate', 'Antibiotics only if clinician decides they are indicated']"
+miscarriage,['Therapies only as prescribed after a clinical evaluation']
+Mitral Valve Disease,['Heart medicines only as prescribed by a clinician']
+Mittelschmerz,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+mono,['Therapies only as prescribed after a clinical evaluation']
+Mononucleosis,['Therapies only as prescribed after a clinical evaluation']
+Mucocele,['Therapies only as prescribed after a clinical evaluation']
+Mucoepidermoid carcinoma,['Therapies only as prescribed after a clinical evaluation']
+multiple sclerosis,['Therapies only as prescribed after a clinical evaluation']
+Muscle Spasm,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Muscular Dystrophy,"['Supportive and multidisciplinary care', 'Medicines only for specific problems if prescribed']"
+myasthenia gravis,['Therapies only as prescribed after a clinical evaluation']
+Myelodysplastic Syndrome,['Therapies only as prescribed after a clinical evaluation']
+Myoclonus,['Therapies only as prescribed after a clinical evaluation']
+Myofascial Pain Syndrome,"['Multimodal pain management plan', 'Medicines only if prescribed']"
+Myopia,['Corrective lenses or procedures as advised by an eye-care professional']
+Myositis,['Therapies only as prescribed after a clinical evaluation']
+Narcolepsy,['Therapies only as prescribed after a clinical evaluation']
+Neonatal Jaundice,['Therapies only as prescribed after a clinical evaluation']
+Neuralgia,"['Multimodal pain management plan', 'Medicines only if prescribed']"
+Neuroblastoma,['Therapies only as prescribed after a clinical evaluation']
+Neuromyelitis Optica,['Therapies only as prescribed after a clinical evaluation']
+Neuropathic Pain,"['Multimodal pain management plan', 'Medicines only if prescribed']"
+neutropenia,['Therapies only as prescribed after a clinical evaluation']
+Nonalcoholic Liver Disease (NASH),['Therapies only as prescribed after a clinical evaluation']
+Normal Pressure Hydrocephalus,['Therapies only as prescribed after a clinical evaluation']
+Normal-Tension Glaucoma,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+Nose Disorder,['Therapies only as prescribed after a clinical evaluation']
+obesity,"['Lifestyle measures', 'Medicines only if prescribed']"
+Ocular Hypertension,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+Omphalitis,['Emergency medical care only']
+Open Wound from Surgical Incision,"['Wound care', 'Antibiotics only if clinician-directed']"
+Open-Angle Glaucoma,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+Opioid Use Disorder,['Treatment only through a clinician or addiction specialist']
+Optic Neuritis,['Therapies only as prescribed after a clinical evaluation']
+Oral Leukoplakia,['Therapies only as prescribed after a clinical evaluation']
+Orbital Cellulitis,['Emergency medical care only']
+Orthorexia Nervosa,"['Specialist-led psychological and nutritional care', 'Medicines only if prescribed for associated conditions']"
+osteoarthritis,"['Topical or oral analgesics if appropriate', 'Other therapies only clinician-directed']"
+Osteochondrosis,['Therapies only as prescribed after a clinical evaluation']
+osteoporosis,"['Calcium / vitamin D and lifestyle measures as advised', 'Bone-protective medicines only if prescribed']"
+Osteosarcoma,['Therapies only as prescribed after a clinical evaluation']
+Other Specified Feeding or Eating Disorder (OSFED),"['Specialist-led psychological and nutritional care', 'Medicines only if prescribed for associated conditions']"
+Otitis Media,"['Analgesia if appropriate', 'Antibiotics only if clinician decides they are indicated']"
+Otosclerosis,['Hearing assessment by an audiologist or ENT clinician']
+ovarian cyst,"['Simple analgesics if appropriate', 'Monitoring as advised']"
+Ovarian Torsion,['Emergency medical care only']
+Overflow Incontinence,"['Pelvic floor / bladder training', 'Medicines only if prescribed']"
+Pain after an Operation,['Analgesia as directed by the surgical team']
+pancreatitis,"['Hospital-based supportive care', 'Pain relief only as directed by a clinician']"
+Panic Attack,"['Psychological therapies preferred first-line in many cases', 'Medicines only if prescribed']"
+Panic disorder,"['Psychological therapies preferred first-line in many cases', 'Medicines only if prescribed']"
+Parasitic Infections,['Therapies only as prescribed after a clinical evaluation']
+Parathyroid Adenoma,['Therapies only as prescribed after a clinical evaluation']
+Parkinson Disease,['Therapies only as prescribed after a clinical evaluation']
+parkinson's disease,['Therapies only as prescribed after a clinical evaluation']
+Parotid stones,"['Hydration and gland massage as advised', 'Other therapies only clinician-directed']"
+Pelvic Organ Prolapse,['Therapies only as prescribed after a clinical evaluation']
+Pemphigus,['Therapies only as prescribed after a clinical evaluation']
+Penile Cancer,['Therapies only as prescribed after a clinical evaluation']
+Peptic Ulcer,"['Antacids', 'H2 blockers or PPIs only as advised by a clinician', 'Treatment of H. pylori only if tested and prescribed']"
+Pericarditis,['Therapies only as prescribed after a clinical evaluation']
+Peritonitis,['Emergency medical care only']
+Peritonsillar Abscess,['Emergency medical care only']
+Peyronie Disease,['Therapies only as prescribed after a clinical evaluation']
+Pharyngitis,"['Supportive care', 'Paracetamol or ibuprofen if appropriate for age']"
+Pica,"['Specialist-led psychological and nutritional care', 'Medicines only if prescribed for associated conditions']"
+Pigmentary Glaucoma,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+Pilonidal Cyst,['Procedural care and antibiotics only if clinician-directed']
+Pineal Tumor,['Therapies only as prescribed after a clinical evaluation']
+Pinguecula,"['Lubricating drops', 'Other therapies only if prescribed']"
+pink eye,"['Supportive care', 'Conjunctival lubricating drops', 'Other drops only if prescribed']"
+Pinworm Infection,['Anthelmintic only as advised by a clinician or pharmacist']
+Pituitary Adenoma,['Therapies only as prescribed after a clinical evaluation']
+Pituitary Disorder,['Therapies only as prescribed after a clinical evaluation']
+Pituitary Tumor,['Therapies only as prescribed after a clinical evaluation']
+Placenta Previa,['Emergency medical care only']
+plantar fasciitis,"['Simple analgesics if appropriate', 'Supportive footwear / physiotherapy as advised']"
+Pleomorphic adenoma,['Therapies only as prescribed after a clinical evaluation']
+pleural effusion,['Therapies only as prescribed after a clinical evaluation']
+pneumonia,['Antibiotics / antivirals only if prescribed after assessment']
+pneumothorax,['Emergency medical care only']
+Poisoning due to Analgesics,"['Emergency medical care only', 'Poison control / emergency services advice']"
+Poisoning due to Antidepressants,"['Emergency medical care only', 'Poison control / emergency services advice']"
+Polycystic Kidney Disease,['Therapies only as prescribed after a clinical evaluation']
+Polycystic Ovarian Syndrome,['Therapies only as prescribed after a clinical evaluation']
+Polycythemia Vera,['Therapies only as prescribed after a clinical evaluation']
+post traumatic stress disorder,"['Psychological therapies', 'Medicines only if prescribed by a mental health clinician']"
+Postpartum Depression,"['Psychological therapies preferred first-line in many cases', 'Antidepressants only if prescribed']"
+Pregnancy-Induced Hypertension,['Therapies only as prescribed after a clinical evaluation']
+Pregnancy-Related Back Pain,"['Simple analgesics if appropriate (check with a clinician in pregnancy)', 'Physiotherapy as advised']"
+Premature Ventricular Contractions (PVCs),['Rhythm or rate-control therapies only as prescribed by a clinician']
+Premenstrual Tension Syndrome,"['Lifestyle measures', 'Medicines only if prescribed']"
+Presbycusis,['Hearing assessment by an audiologist or ENT clinician']
+Priapism,['Emergency medical care only']
+Primary Insomnia,"['Address underlying cause', 'Hypnotics only short-term if prescribed']"
+Primary Peritoneal Cancer,['Therapies only as prescribed after a clinical evaluation']
+Prostatitis,"['Antibiotics only if prescribed', 'Other therapies only clinician-directed']"
+Protein Deficiency,"['Dietary correction', 'Supplements only as advised after testing']"
+Pseudohypoparathyroidism,['Therapies only as prescribed after a clinical evaluation']
+psychosis,"['Psychological therapies', 'Medicines only if prescribed by a mental health clinician']"
+Pterygium,"['Lubricating drops', 'Other therapies only if prescribed']"
+Pulmonary Congestion,['Therapies only as prescribed after a clinical evaluation']
+pulmonary embolism,['Emergency medical care only']
+Pulmonary Eosinophilia,['Therapies only as prescribed after a clinical evaluation']
+Pulmonary Fibrosis,['Therapies only as prescribed after a clinical evaluation']
+pulmonary hypertension,['Therapies only as prescribed after a clinical evaluation']
+Pulmonic Valve Disease,['Heart medicines only as prescribed by a clinician']
+Pyloric stenosis,['Surgical assessment by a paediatric specialist']
+Recurrent salivary stones,"['Hydration and gland massage as advised', 'Other therapies only clinician-directed']"
+Restless Leg Syndrome,['Therapies only as prescribed after a clinical evaluation']
+retinal detachment,['Emergency medical care only']
+Retinoblastoma,['Therapies only as prescribed after a clinical evaluation']
+rhabdomyolysis,['Emergency medical care only']
+Rhabdomyosarcoma,['Therapies only as prescribed after a clinical evaluation']
+rheumatoid arthritis,['Therapies only as prescribed after a clinical evaluation']
+Rocky Mountain Spotted Fever,['Therapies only as prescribed after a clinical evaluation']
+Rotator Cuff Injury,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Round Ligament Pain,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Rumination Disorder,"['Specialist-led psychological and nutritional care', 'Medicines only if prescribed for associated conditions']"
+Scabies,['Prescribed or pharmacist-advised scabicide']
+Scarlet Fever,['Antibiotics only if prescribed after assessment']
+schizophrenia,"['Psychological therapies', 'Medicines only if prescribed by a mental health clinician']"
+sciatica,"['Simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+Scleritis,"['Urgent eye assessment', 'Eye drops only if prescribed']"
+Scleroderma,['Therapies only as prescribed after a clinical evaluation']
+Scurvy,"['Dietary correction', 'Supplements only as advised after testing']"
+seasonal allergies,"['Non-sedating antihistamines (educational)', 'Intranasal corticosteroid spray (educational)']"
+sebaceous cyst,['Procedural care and antibiotics only if clinician-directed']
+Secondary Glaucoma,['Pressure-lowering eye drops or procedures only as prescribed by an eye specialist']
+"Sedative, Hypnotic, or Anxiolytic Use Disorder",['Treatment only through a clinician or addiction specialist']
+Sedatives Poisoning,"['Emergency medical care only', 'Poison control / emergency services advice']"
+sepsis,['Emergency medical care only']
+shingles,"['Antivirals only if prescribed (time-sensitive)', 'Simple analgesics if appropriate']"
+Sialolithiasis,"['Hydration and gland massage as advised', 'Other therapies only clinician-directed']"
+sickle cell anemia,['Therapies only as prescribed after a clinical evaluation']
+Sickle Cell Disease,['Therapies only as prescribed after a clinical evaluation']
+sinusitis,"['Supportive care', 'Antibiotics only for selected bacterial cases as judged by a clinician']"
+Sjögren's syndrome,['Therapies only as prescribed after a clinical evaluation']
+Soft Tissue Sarcoma,['Therapies only as prescribed after a clinical evaluation']
+Spinal Cord Tumor,['Therapies only as prescribed after a clinical evaluation']
+Spondylitis,"['Simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+spondylosis,"['Simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+sprained ankle,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+sprained knee,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+sprained wrist,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Stenosis of the Tear Duct,"['Tear duct massage as advised', 'Procedures only if clinician-directed']"
+Stimulant Use Disorder,['Treatment only through a clinician or addiction specialist']
+Stomach Cancer,['Therapies only as prescribed after a clinical evaluation']
+stomach flu,"['Oral rehydration solution', 'Antiemetics only if clinician-directed']"
+stomach ulcer,"['Antacids', 'H2 blockers or PPIs only as advised by a clinician', 'Treatment of H. pylori only if tested and prescribed']"
+strep throat,['Antibiotics only if prescribed after assessment']
+Stress Incontinence,"['Pelvic floor / bladder training', 'Medicines only if prescribed']"
+stroke,['Emergency medical care only']
+Subdural hemorrhage,['Emergency medical care only']
+Submandibular stones,"['Hydration and gland massage as advised', 'Other therapies only clinician-directed']"
+Syndrome of Inappropriate Secretion of ADH (SIADH),['Correction of the underlying cause under clinician supervision']
+Syphilis,['Antimicrobials only if prescribed after testing']
+Syringomyelia,['Therapies only as prescribed after a clinical evaluation']
+Temporomandibular Joint Disorder,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Testicular Cancer,['Therapies only as prescribed after a clinical evaluation']
+Thalassemia,['Therapies only as prescribed after a clinical evaluation']
+Thoracic Aortic Aneurysm,['Emergency medical care only']
+thoracic radiculopathy,"['Simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+Threatened Pregnancy,['Emergency medical care only']
+Thrombocytopenia,['Therapies only as prescribed after a clinical evaluation']
+Thrombophlebitis,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Thyroid Disease,['Therapies only as prescribed after a clinical evaluation']
+thyroid nodules,['Therapies only as prescribed after a clinical evaluation']
+Tietze Syndrome,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Torticollis,"['Rest and simple analgesics if appropriate', 'Physiotherapy as advised by a clinician']"
+Transient ischemic attack,['Emergency medical care only']
+traumatic brain injury,"['Rest and gradual return to activity', 'Simple analgesics if appropriate', 'Emergency care if symptoms worsen']"
+Trichomoniasis,['Antimicrobials only if prescribed after testing']
+Tuberculosis,['Therapies only as prescribed after a clinical evaluation']
+Tuberous Sclerosis,"['Supportive and multidisciplinary care', 'Medicines only for specific problems if prescribed']"
+Turner syndrome,"['Supportive and multidisciplinary care', 'Medicines only for specific problems if prescribed']"
+type 1 diabetes,"['Insulin only as prescribed', 'Lifestyle measures']"
+type 2 diabetes,"['Lifestyle measures', 'Medicines only if prescribed after diagnosis']"
+ulcerative colitis,['Therapies only as prescribed after a clinical evaluation']
+upper respiratory infection,"['Supportive care', 'Saline nasal rinse', 'Paracetamol for discomfort if age-appropriate']"
+Urethral Valves,['Surgical assessment by a paediatric specialist']
+Urge Incontinence,"['Pelvic floor / bladder training', 'Medicines only if prescribed']"
+Urinary Stones (Kidney Stones),"['Fluids and simple analgesics if appropriate', 'Other therapies only clinician-directed']"
+Urinary Tract Infection (UTI),['Antibiotics only if prescribed']
+Urticaria (Hives),"['Non-sedating antihistamines (educational)', 'Trigger avoidance']"
+Uterine Cancer,['Therapies only as prescribed after a clinical evaluation']
+Vaginal Cancer,['Therapies only as prescribed after a clinical evaluation']
+Vaginal Cyst,['Procedural care and antibiotics only if clinician-directed']
+Vaginal Yeast Infection,['Antifungal treatment only as advised by a clinician or pharmacist']
+Varicose Veins,"['Compression stockings as advised', 'Procedures only if clinician-directed']"
+Vasculitis,['Therapies only as prescribed after a clinical evaluation']
+Vesicoureteral Reflux,['Therapies only as prescribed after a clinical evaluation']
+Viral Warts,['Topical or procedural treatments only as advised by a clinician']
+Vitamin A Deficiency,"['Dietary correction', 'Supplements only as advised after testing']"
+Vitamin B12 Deficiency,"['Dietary correction', 'Supplements only as advised after testing']"
+vitamin d deficiency,"['Dietary correction', 'Supplements only as advised after testing']"
+Vitreous Hemorrhage,['Emergency medical care only']
+Vocal cord polyp,"['Voice rest', 'Procedures only if clinician-directed']"
+Volvulus,['Emergency medical care only']
+Von Hippel-Lindau Disease,['Therapies only as prescribed after a clinical evaluation']
+Von Willebrand Disease,['Therapies only as prescribed after a clinical evaluation']
+Vulvar Cancer,['Therapies only as prescribed after a clinical evaluation']
+Vulvodynia,['Topical or oral therapies only if prescribed after assessment']
+Warthin tumor,['Therapies only as prescribed after a clinical evaluation']
+West Nile Virus,['Therapies only as prescribed after a clinical evaluation']
+Wharton's duct stones,"['Hydration and gland massage as advised', 'Other therapies only clinician-directed']"
+Whooping Cough,['Therapies only as prescribed after a clinical evaluation']
+Wilms Tumor,['Therapies only as prescribed after a clinical evaluation']
+Wilson Disease,['Therapies only as prescribed after a clinical evaluation']
+Wilson's Disease,['Therapies only as prescribed after a clinical evaluation']
+Zika Virus,['Therapies only as prescribed after a clinical evaluation']
