@@ -1,0 +1,648 @@
+﻿Disease,Training_records,Description,Precautions,Diet,Medication,Has_description,Has_precautions,Has_diet,Has_medication_reference
+Abdominal Hernia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Abdominal Injury,100,,,,Emergency medical care only,False,False,False,True
+abscess,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Abscess of Nose,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Abscess of the Lung,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Achalasia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+acid reflux,100,,,,Antacids | H2 blockers or PPIs only as advised by a clinician,False,False,False,True
+Acinic cell carcinoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Acne vulgaris,100,Common chronic inflammatory skin condition of pilosebaceous units.,Gentle skin care | See a clinician for severe nodular or scarring acne,,Topical benzoyl peroxide / retinoids as directed by a clinician,True,True,False,True
+Acoustic Neuroma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Acromegaly,100,Acromegaly -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Actinic Keratosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Acute bronchitis,100,Usually viral inflammation of the bronchi. Cough can last 1–3 weeks.,"Avoid smoke | Seek care if shortness of breath worsens, high fever, or cough with blood",,Supportive care | Inhaled bronchodilator only if clinician-directed,True,True,False,True
+Acute Bronchospasm,100,,,,Inhaled bronchodilator / preventer only as prescribed,False,False,False,True
+Acute cystitis,100,Lower urinary tract infection limited to the bladder.,Clinical assessment recommended | Increase fluids unless advised otherwise,,Antibiotics only if prescribed,True,True,False,True
+Acute gastroenteritis,100,Usually viral inflammation of the stomach and intestines. Focus on hydration.,"Oral rehydration | Seek care for blood in stool, severe dehydration, persistent vomiting, or high fever",Clear fluids | BRAT-style foods as tolerated | Avoid dairy and greasy food early on,Oral rehydration solution | Antiemetics only if clinician-directed,True,True,True,True
+Acute Glaucoma,100,,,,Emergency medical care only,False,False,False,True
+Acute Kidney Injury,101,Acute Kidney Injury -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Acute Otitis Media,100,,,,Analgesia if appropriate | Antibiotics only if clinician decides they are indicated,False,False,False,True
+Acute Pancreatitis,100,,,,Hospital-based supportive care | Pain relief only as directed by a clinician,False,False,False,True
+acute renal failure,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Acute Sinusitis,100,,,,Supportive care | Antibiotics only for selected bacterial cases as judged by a clinician,False,False,False,True
+Acute viral pharyngitis,100,Viral throat infection. Most cases do not need antibiotics.,"Fluids and rest | Seek care for severe pain, drooling, difficulty breathing, or rash with fever",,Supportive care | Paracetamol or ibuprofen if appropriate for age,True,True,False,True
+Addison's Disease,100,Addison's Disease -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Adenoid cystic carcinoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Adrenal Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Adrenal Tumor,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+alcohol intoxication,100,,,,Emergency medical care only,False,False,False,True
+Alcohol Use Disorder,100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+alcoholism,100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Alopecia,100,,,,Topical or oral therapies only if prescribed after assessment,False,False,False,True
+Alpha-1 Antitrypsin Deficiency,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+alzheimer's disease,100,,,,Supportive care and safety planning | Symptomatic medicines only if prescribed by a specialist,False,False,False,True
+Amyloidosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Anal Fissure,100,,,,High-fibre diet and hydration | Topical therapies only if clinician-advised,False,False,False,True
+anaphylaxis,100,,,,Emergency medical care only,False,False,False,True
+anemia,100,,,,Treat the underlying cause | Iron or other supplements only after testing and clinician advice,False,False,False,True
+Anemia due to Chronic Kidney Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Anemia due to Malignancy,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Anemia of Chronic Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+aneurysm,100,,,,Emergency medical care only,False,False,False,True
+angina,100,,,,Emergency medical care for new or severe chest pain | Heart medicines only if prescribed,False,False,False,True
+Angle-Closure Glaucoma,100,,,,Emergency medical care only,False,False,False,True
+Ankylosing Spondylitis,100,Ankylosing Spondylitis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Anorexia Nervosa,100,,,,Specialist-led psychological and nutritional care | Medicines only if prescribed for associated conditions,False,False,False,True
+Antihypertensives Poisoning,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+Antimicrobial Drugs Poisoning,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+Anxiety,100,,,,Psychological therapies preferred first-line in many cases | Medicines only if prescribed,False,False,False,True
+Anxiety Disorder,100,,,,Psychological therapies preferred first-line in many cases | Medicines only if prescribed,False,False,False,True
+aphasia,100,,,,Speech and language therapy | Medicines only for the underlying cause as directed by a clinician,False,False,False,True
+Aplastic Anemia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+appendicitis,100,,,,Emergency medical care only,False,False,False,True
+arrhythmia,100,,,,Rhythm or rate-control therapies only as prescribed by a clinician,False,False,False,True
+arthritis,100,,,,Topical or oral analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+asthma,100,,,,Inhaled bronchodilator / preventer only as prescribed,False,False,False,True
+Asthma exacerbation (possible),100,Reversible airway obstruction with wheeze and breathlessness.,"Use prescribed reliever if available | Seek emergency care for severe breathlessness, blue lips, or inability to speak full sentences",,Inhaled bronchodilator / preventer only as prescribed,True,True,False,True
+Astigmatism,100,,,,Corrective lenses or procedures as advised by an eye-care professional,False,False,False,True
+Atelectasis,100,,,,Breathing exercises and supportive care | Treat the underlying cause as directed by a clinician,False,False,False,True
+atopic dermatitis,100,,,,Emollients | Topical anti-inflammatories only if prescribed,False,False,False,True
+Atopic eczema flare,100,Chronic itchy inflammatory skin condition with episodic flares.,Regular emollients | Avoid known triggers | Seek care for infected or severe flares,,Emollients | Topical anti-inflammatories only if prescribed,True,True,False,True
+atrial fibrillation,100,,,,Rhythm or rate-control therapies only as prescribed by a clinician,False,False,False,True
+Atrophic vaginitis,100,,,,Vaginal moisturisers | Topical hormonal therapy only if prescribed,False,False,False,True
+Attention Deficit Hyperactivity Disorder (ADHD),100,,,,Behavioural and educational support | Medicines only if prescribed by a specialist,False,False,False,True
+Autism,100,,,,Behavioural and educational support | Medicines only if prescribed by a specialist,False,False,False,True
+Avoidant/Restrictive Food Intake Disorder (ARFID),100,,,,Specialist-led psychological and nutritional care | Medicines only if prescribed for associated conditions,False,False,False,True
+Bacterial Vaginosis,100,,,,Antibiotics only if prescribed after assessment,False,False,False,True
+Balanitis,100,,,,Gentle hygiene | Topical therapies only if clinician-advised,False,False,False,True
+Basal Cell Carcinoma,101,Basal Cell Carcinoma -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+bed bug bite,100,,,,Cooling / soothing measures | Topical or oral antihistamine only if appropriate,False,False,False,True
+Behcet's Disease,100,Behcet's Disease -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Bell Palsy,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Bell's Palsy,101,Bell's Palsy -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Benign Kidney Cyst,100,,,,Usually monitoring only | Treatment only if clinician-directed,False,False,False,True
+Benign Prostatic Hyperplasia,101,Benign Prostatic Hyperplasia -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Benzodiazepine Use Disorder,100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Binge Eating Disorder,100,,,,Specialist-led psychological and nutritional care | Medicines only if prescribed for associated conditions,False,False,False,True
+bipolar disorder,100,,,,Psychological therapies | Medicines only if prescribed by a mental health clinician,False,False,False,True
+bladder cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Bladder Disorder,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Bone Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+bone fracture,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+bone infection,100,,,,Antibiotics and surgical care only as directed by a clinician,False,False,False,True
+Bone Spur of the Calcaneus,100,,,,Simple analgesics if appropriate | Supportive footwear / physiotherapy as advised,False,False,False,True
+borderline personality disorder,100,,,,Psychological therapies | Medicines only if prescribed by a mental health clinician,False,False,False,True
+Brain Tumor,101,Brain Tumor -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+breast cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+bronchitis,100,,,,Supportive care | Inhaled bronchodilator only if clinician-directed,False,False,False,True
+Bulimia Nervosa,100,,,,Specialist-led psychological and nutritional care | Medicines only if prescribed for associated conditions,False,False,False,True
+Bullous Pemphigoid,100,Bullous Pemphigoid -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+burn,100,,,,Cool running water and first aid | Analgesia if appropriate | Medical care for significant burns,False,False,False,True
+Bursitis,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Candidiasis,100,,,,Antifungal treatment only as advised by a clinician or pharmacist,False,False,False,True
+Cannabis Use Disorder,100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Carbon Monoxide Poisoning,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+Carcinoid Tumor,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+cardiac arrest,100,,,,Emergency medical care only,False,False,False,True
+cardiomyopathy,100,,,,Heart medicines only as prescribed by a clinician,False,False,False,True
+carpal tunnel syndrome,100,,,,Simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+Cat Scratch Disease,100,,,,Supportive care | Antivirals only if clinician-directed,False,False,False,True
+cataracts,100,,,,No medicine corrects cataracts; surgical assessment by an eye specialist,False,False,False,True
+celiac disease,100,,,,Strict gluten-free diet under clinician or dietitian guidance,False,False,False,True
+Cellulitis,101,Cellulitis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Cervical Cancer,101,Cervical Cancer -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+cervical radiculopathy,100,,,,Simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+Chagas Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Chalazion,100,,,,Warm compresses | Other therapies only if clinician-directed,False,False,False,True
+Chancroid,100,,,,Antimicrobials only if prescribed after testing,False,False,False,True
+chicken pox,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Chickenpox,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+chlamydia,100,,,,Antimicrobials only if prescribed after testing,False,False,False,True
+cholangiocarcinoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+cholecystitis,100,,,,Pain relief and further management only as directed by a clinician,False,False,False,True
+Choledocholithiasis,100,,,,Pain relief and further management only as directed by a clinician,False,False,False,True
+Cholera,100,Cholera -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Cholesteatoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Chondrosarcoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Chordoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Choriocarcinoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Chorioretinitis,100,,,,Urgent eye assessment | Eye drops only if prescribed,False,False,False,True
+Chronic Fatigue Syndrome,101,Chronic Fatigue Syndrome -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Chronic Glaucoma,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+Chronic Headache,100,,,,Simple analgesics if appropriate | Specific migraine therapies only if prescribed,False,False,False,True
+Chronic Inflammatory Demyelinating Polyneuropathy (CIDP),100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+chronic kidney disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Chronic Knee Pain,100,,,,Simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+Chronic Migraine,100,,,,Simple analgesics if appropriate | Specific migraine therapies only if prescribed,False,False,False,True
+chronic obstructive pulmonary disease,100,,,,Inhaled therapies only as prescribed | Smoking-cessation support,False,False,False,True
+Chronic Otitis Media,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+chronic pain,100,,,,Multimodal pain management plan | Medicines only if prescribed,False,False,False,True
+Chronic Rheumatic Fever,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Chronic Sinusitis,100,,,,Supportive care | Antibiotics only for selected bacterial cases as judged by a clinician,False,False,False,True
+Cirrhosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+cirrhosis of the liver,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Cluster Headache,100,Cluster Headache -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Coagulation (Bleeding) Disorder,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Cold Sore,100,,,,Antivirals only if prescribed | Symptom relief if appropriate,False,False,False,True
+colon cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Colonic Polyp,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Colorectal Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Common cold,101,Mild viral upper-respiratory infection. Usually self-limited over several days.,"Rest and fluids | Hand hygiene | See a clinician if high fever, severe headache, stiff neck, or breathing difficulty develops",Warm fluids | Adequate hydration,Supportive care | Saline nasal rinse | Paracetamol for discomfort if age-appropriate,True,True,True,True
+Complex Regional Pain Syndrome,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Complex Regional Pain Syndrome (CRPS),100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+concussion,100,,,,Rest and gradual return to activity | Simple analgesics if appropriate | Emergency care if symptoms worsen,False,False,False,True
+Conductive Hearing Loss,100,,,,Hearing assessment by an audiologist or ENT clinician,False,False,False,True
+Congenital Glaucoma,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+Congenital rubella,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+congestive heart failure,100,,,,Heart medicines only as prescribed by a clinician,False,False,False,True
+Conjunctivitis,100,,,,Supportive care | Conjunctival lubricating drops | Other drops only if prescribed,False,False,False,True
+Conjunctivitis due to Allergy,100,,,,Supportive care | Conjunctival lubricating drops | Other drops only if prescribed,False,False,False,True
+Conjunctivitis (likely viral/allergic),100,Inflammation of the conjunctiva; viral and allergic causes are common.,"Hand hygiene | Seek care for severe pain, vision loss, or light sensitivity with trauma",,Lubricating drops | Other drops only if prescribed,True,True,False,True
+Constipation,100,Infrequent or difficult passage of stool.,"Fluids and fibre | Seek care for blood, weight loss, or severe pain",Fibre-rich foods | Adequate water,Osmotic laxatives only as advised,True,True,True,True
+Contact dermatitis,101,Skin inflammation from irritant or allergic contact.,"Avoid the trigger | Seek care for widespread rash, facial/genital involvement, or signs of infection",,Emollients | Topical corticosteroid only if clinician-advised,True,True,False,True
+Conversion Disorder,100,,,,Psychological therapies | Medicines only if prescribed by a mental health clinician,False,False,False,True
+Cornea Infection,100,,,,Urgent eye assessment | Eye drops only if prescribed,False,False,False,True
+Corneal Abrasion,100,,,,Urgent eye assessment | Eye drops only if prescribed,False,False,False,True
+Corneal Disorder,100,,,,Urgent eye assessment | Eye drops only if prescribed,False,False,False,True
+coronary artery disease,100,,,,Lifestyle measures | Medicines only if prescribed,False,False,False,True
+Coronary Atherosclerosis,100,,,,Lifestyle measures | Medicines only if prescribed,False,False,False,True
+COVID-19,101,COVID-19 -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Cranial Nerve Palsy,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Craniopharyngioma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+crohn's disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Crushing Injury,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Cryptococcosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Cryptorchidism,100,,,,Surgical assessment by a paediatric specialist,False,False,False,True
+Cushing's Syndrome,100,Cushing's Syndrome -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Cyst of the Eyelid,100,,,,Warm compresses | Other therapies only if clinician-directed,False,False,False,True
+Cystic Fibrosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Cytomegalovirus Infection,100,Cytomegalovirus Infection -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+deep vein thrombosis,100,,,,Anticoagulants only if prescribed after urgent assessment,False,False,False,True
+dementia,100,,,,Supportive care and safety planning | Symptomatic medicines only if prescribed by a specialist,False,False,False,True
+Dengue Fever,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Dental Caries,100,,,,Dental assessment | Fluoride or antiseptic products as advised by a dentist,False,False,False,True
+Depression,100,,,,Psychological therapies preferred first-line in many cases | Antidepressants only if prescribed,False,False,False,True
+Dermatitis due to Sun Exposure,100,,,,Cooling measures and sun protection | Topical treatment only if clinician-advised,False,False,False,True
+Dermatomyositis,100,Dermatomyositis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Diabetic Ketoacidosis,100,Diabetic Ketoacidosis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Diabetic Kidney Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Diabetic retinopathy,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Diphtheria,100,Diphtheria -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Dislocation of the Ankle,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Dislocation of the Elbow,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Dislocation of the Patella,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+diverticulitis,100,,,,Supportive care | Antivirals only if clinician-directed,False,False,False,True
+diverticulosis,100,,,,High-fibre diet as advised by a clinician,False,False,False,True
+Drug Abuse (Barbiturates),100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Drug Abuse (Cocaine),100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Drug Abuse (Methamphetamine),100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Drug Reaction,100,,,,Stop a suspected medicine only on clinician or pharmacist advice | Emergency care for severe reactions,False,False,False,True
+drug withdrawal,100,,,,Medically supervised withdrawal management only,False,False,False,True
+Dry Skin,100,,,,Emollients,False,False,False,True
+Dysthymic Disorder,100,,,,Psychological therapies preferred first-line in many cases | Antidepressants only if prescribed,False,False,False,True
+Ebola,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Ectopic Pregnancy,101,Ectopic Pregnancy -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Eczema,100,,,,Emollients | Topical anti-inflammatories only if prescribed,False,False,False,True
+Edward Syndrome,100,,,,Supportive and multidisciplinary care | Medicines only for specific problems if prescribed,False,False,False,True
+Emphysema,100,,,,Inhaled therapies only as prescribed | Smoking-cessation support,False,False,False,True
+Empyema,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+encephalitis,100,,,,Emergency medical care only,False,False,False,True
+encephalopathy,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+endometrial cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Endometriosis,101,Endometriosis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Endophthalmitis,100,,,,Emergency medical care only,False,False,False,True
+Ependymoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Epididymitis,101,Epididymitis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+epilepsy,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Erectile Dysfunction,100,,,,Medicines only if prescribed after assessment,False,False,False,True
+Erythema Multiforme,100,Erythema Multiforme -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+esophageal cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Esophageal Varices,100,,,,Emergency medical care only,False,False,False,True
+Ethylene glycol poisoning-1,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+Ethylene glycol poisoning-2,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+Ethylene glycol poisoning-3,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+Ewing Sarcoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Exfoliation Glaucoma,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+Extrapyramidal Effect of Drugs,100,,,,Review of the causative medicine by the prescriber only,False,False,False,True
+Eye alignment disorder,100,,,,"Glasses, patching or surgery only as advised by an eye specialist",False,False,False,True
+Fallopian Tube Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Fat Embolism,100,,,,Emergency medical care only,False,False,False,True
+Female Infertility of Unknown Cause,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Fetal Alcohol Syndrome,100,,,,Supportive and multidisciplinary care | Medicines only for specific problems if prescribed,False,False,False,True
+fibroids,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Fibromyalgia,101,Fibromyalgia -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Flat Feet,100,,,,Simple analgesics if appropriate | Supportive footwear / physiotherapy as advised,False,False,False,True
+Food Allergy,100,,,,Avoid trigger foods | Emergency action plan only if prescribed,False,False,False,True
+Foreign Body in the Gastrointestinal Tract,100,,,,Emergency medical care only,False,False,False,True
+Foreign Body in the Throat,100,,,,Emergency medical care only,False,False,False,True
+Fracture,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Fracture of the Arm,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Fracture of the Neck,100,,,,Emergency medical care only,False,False,False,True
+Fracture of the Patella,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Fracture of the Rib,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Fracture of the Shoulder,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Fungal Infection of the Skin,100,,,,Antifungal treatment only as advised by a clinician or pharmacist,False,False,False,True
+gallstones,100,,,,Pain relief and further management only as directed by a clinician,False,False,False,True
+gastritis,100,,,,Antacids | H2 blockers or PPIs only as advised by a clinician,False,False,False,True
+Gastroenteritis (Stomach Flu),100,,,,Oral rehydration solution | Antiemetics only if clinician-directed,False,False,False,True
+Gastroesophageal Reflux Disease (GERD),100,,,,Antacids | H2 blockers or PPIs only as advised by a clinician,False,False,False,True
+Gastroesophageal reflux (GERD),100,Retrograde flow of gastric contents causing heartburn and related symptoms.,"Elevate head of bed | Avoid late large meals | Seek care for alarm features: weight loss, bleeding, progressive dysphagia","Smaller meals | Reduce trigger foods (spicy, fatty, caffeine, alcohol)",Antacids | H2 blockers or PPIs only as advised by a clinician,True,True,True,True
+Gastrointestinal Hemorrhage,100,,,,Emergency medical care only,False,False,False,True
+gastroparesis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Genital Herpes,100,,,,Antivirals only if prescribed | Symptom relief if appropriate,False,False,False,True
+GERD,100,,,,Antacids | H2 blockers or PPIs only as advised by a clinician,False,False,False,True
+Gestational Cholestasis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Gestational Diabetes,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Gestational Hypertension,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Gestational Trophoblastic Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+glaucoma,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+Glioblastoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Glucocorticoid Deficiency,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+goiter,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Gonorrhea,100,,,,Antimicrobials only if prescribed after testing,False,False,False,True
+Gout,101,Gout -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Granulomatosis with Polyangiitis,100,Granulomatosis with Polyangiitis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Graves' Disease,100,Graves' Disease -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+groin hernia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Gum Disease,100,,,,Dental assessment | Fluoride or antiseptic products as advised by a dentist,False,False,False,True
+Hallucinogen Use Disorder,100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Hashimoto's Thyroiditis,100,Hashimoto's Thyroiditis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Hashimoto Thyroiditis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Head and Neck Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Headache after lumbar puncture,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+heart attack,100,,,,Emergency medical care only,False,False,False,True
+Heart Block,100,,,,Heart medicines only as prescribed by a clinician,False,False,False,True
+Heart Failure,100,,,,Heart medicines only as prescribed by a clinician,False,False,False,True
+Hemarthrosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hemochromatosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hemolytic Anemia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hemophilia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hemorrhoids,100,,,,Fibre and fluids | Topical therapies only if appropriate,False,False,False,True
+Hepatic Encephalopathy,100,,,,Emergency medical care only,False,False,False,True
+Hepatitis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+hepatitis a,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+hepatitis b,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+hepatitis c,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hepatitis due to a Toxin,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hepatocellular Carcinoma,100,Hepatocellular Carcinoma -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Herpangina,100,,,,Supportive care | Simple analgesics if appropriate,False,False,False,True
+Herpes Simplex,100,,,,Antivirals only if prescribed | Symptom relief if appropriate,False,False,False,True
+hiatal hernia,100,,,,Antacids | H2 blockers or PPIs only as advised by a clinician,False,False,False,True
+high blood pressure,100,,,,Antihypertensives only if prescribed,False,False,False,True
+high cholesterol,100,,,,Lifestyle measures | Lipid-lowering medicines only if prescribed,False,False,False,True
+Hirschsprung Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hirsutism,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+hiv/aids,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+hives,100,,,,Non-sedating antihistamines (educational) | Trigger avoidance,False,False,False,True
+Hodgkin Lymphoma,100,Hodgkin Lymphoma -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+HPV Infection,100,,,,Topical or procedural treatments only as advised by a clinician,False,False,False,True
+Huntington Disease,100,,,,Supportive and multidisciplinary care | Medicines only for specific problems if prescribed,False,False,False,True
+Hydrocele of the Testicle,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hydrocephalus,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hydronephrosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hypercalcemia,100,,,,Correction of the underlying cause under clinician supervision,False,False,False,True
+Hypercholesterolemia,100,,,,Lifestyle measures | Lipid-lowering medicines only if prescribed,False,False,False,True
+Hyperemesis Gravidarum,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hypergammaglobulinemia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hyperhidrosis,100,,,,Antiperspirants | Other therapies only if clinician-directed,False,False,False,True
+Hyperkalemia,100,,,,Emergency medical care only,False,False,False,True
+Hyperopia,100,,,,Corrective lenses or procedures as advised by an eye-care professional,False,False,False,True
+Hyperosmotic Hyperketotic State,100,,,,Emergency medical care only,False,False,False,True
+Hyperparathyroidism,100,Hyperparathyroidism -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Hyperprolactinemia,100,Hyperprolactinemia -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Hypertension,100,,,,Antihypertensives only if prescribed,False,False,False,True
+Hypertension-related symptoms (nonspecific),100,High blood pressure is often silent; symptoms are nonspecific and need measurement.,"Have blood pressure checked | Seek emergency care for severe chest pain, neurological deficits, or sudden severe headache",,Antihypertensives only if prescribed,True,True,False,True
+Hypertensive Heart Disease,100,,,,Heart medicines only as prescribed by a clinician,False,False,False,True
+hyperthyroidism,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Hypertrophic Obstructive Cardiomyopathy (HOCM),100,,,,Heart medicines only as prescribed by a clinician,False,False,False,True
+Hypocalcemia,100,,,,Correction of the underlying cause under clinician supervision,False,False,False,True
+hypoglycemia,100,,,,Fast-acting carbohydrate if the person is alert and able to swallow | Emergency care if severe,False,False,False,True
+hyponatremia,100,,,,Correction of the underlying cause under clinician supervision,False,False,False,True
+Hypoparathyroidism,100,Hypoparathyroidism -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Hypospadias,100,,,,Surgical assessment by a paediatric specialist,False,False,False,True
+hypothyroidism,100,,,,Thyroid hormone replacement only as prescribed,False,False,False,True
+Idiopathic Absence of Menstruation,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Idiopathic Nonmenstrual Bleeding,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Idiopathic Thrombocytopenic Purpura,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Impetigo,100,Impetigo -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Impulse Control Disorder,100,,,,Psychological therapies | Medicines only if prescribed by a mental health clinician,False,False,False,True
+Indigestion,100,,,,Antacids | H2 blockers or PPIs only as advised by a clinician,False,False,False,True
+Induced Abortion,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Infection of Open Wound,100,,,,Wound care | Antibiotics only if clinician-directed,False,False,False,True
+Infertility,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Influenza,100,,,,Supportive care | Antivirals only if clinician-directed,False,False,False,True
+Influenza (Flu),100,,,,Supportive care | Antivirals only if clinician-directed,False,False,False,True
+Injury to Internal Organ,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Injury to the Finger,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Injury to the Leg,100,,,,Immobilisation and orthopaedic assessment | Analgesia as directed by a clinician,False,False,False,True
+Insect Bites,100,,,,Cooling / soothing measures | Topical or oral antihistamine only if appropriate,False,False,False,True
+insect bites and stings,100,,,,Cooling / soothing measures | Topical or oral antihistamine only if appropriate,False,False,False,True
+Insomnia (symptom pattern),100,Difficulty initiating or maintaining sleep with daytime impact.,Sleep hygiene | Seek care if chronic or associated with mood/breathing problems,,Address underlying cause | Hypnotics only short-term if prescribed,True,True,False,True
+Insulin Overdose,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+Intertrigo,100,,,,Keep the area clean and dry | Topical antifungal or other treatment only if advised,False,False,False,True
+Intestinal Malabsorption,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Intracranial Abscess,100,,,,Emergency medical care only,False,False,False,True
+Intracranial Hemorrhage,100,,,,Emergency medical care only,False,False,False,True
+iron deficiency anemia,100,,,,Treat the underlying cause | Iron or other supplements only after testing and clinician advice,False,False,False,True
+Irritable bowel pattern,100,Functional bowel symptoms without alarm features; diagnosis of exclusion by clinicians.,"Seek care for alarm features: bleeding, nocturnal symptoms, weight loss, anemia",Regular meals | Identify personal triggers,Symptomatic therapies only if clinician-directed,True,True,True,True
+irritable bowel syndrome,100,,,,Symptomatic therapies only if clinician-directed,False,False,False,True
+Ischemia of the Bowel,100,,,,Emergency medical care only,False,False,False,True
+Juvenile Rheumatoid Arthritis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Kaposi's Sarcoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Kidney Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Kidney Failure,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+kidney infection,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+kidney stone,100,,,,Fluids and simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+Kidney Stones,100,,,,Fluids and simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+Labyrinthitis,100,,,,Symptomatic medicines only if clinician-directed,False,False,False,True
+Lateral Epicondylitis (Tennis Elbow),100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Lead Poisoning,100,,,,Remove the source of exposure | Chelation or other treatment only by a specialist,False,False,False,True
+Legionnaires' Disease,100,Legionnaires' Disease -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Leishmaniasis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Leukemia,101,Leukemia -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Lice,100,,,,Medicated lotions only as per the product label or pharmacist advice,False,False,False,True
+liver cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+low back pain,100,,,,Simple analgesics if appropriate | Avoid prolonged bed rest,False,False,False,True
+Low-Tension Glaucoma,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+Ludwig's angina,100,,,,Emergency medical care only,False,False,False,True
+Lung Cancer,101,Lung Cancer -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Lung Contusion,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+lupus,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+lyme disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Lymphedema,100,,,,Compression and skin care | Other therapies only clinician-directed,False,False,False,True
+Lymphoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Macular Degeneration,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Magnesium Deficiency,100,,,,Dietary correction | Supplements only as advised after testing,False,False,False,True
+major depression,100,,,,Psychological therapies preferred first-line in many cases | Antidepressants only if prescribed,False,False,False,True
+Malaria,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Marijuana Abuse,100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Mastoiditis,100,,,,Emergency medical care only,False,False,False,True
+Measles,101,Measles -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Medulloblastoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Melanoma,101,Melanoma -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Meniere Disease,100,,,,Symptomatic medicines only if clinician-directed,False,False,False,True
+Meningioma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+meningitis,100,,,,Emergency medical care only,False,False,False,True
+Menopause,100,,,,Lifestyle measures | Hormonal or other therapies only if prescribed,False,False,False,True
+Mesothelioma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Microscopic Polyangiitis,100,Microscopic Polyangiitis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+middle ear infection,100,,,,Analgesia if appropriate | Antibiotics only if clinician decides they are indicated,False,False,False,True
+Migraine,101,"Recurrent primary headache disorder, often with sensory sensitivity and nausea.","Rest in a dark quiet room | Seek urgent care for sudden worst-ever headache, neurological deficits, fever with stiff neck",,Simple analgesics if appropriate | Specific migraine therapies only if prescribed,True,True,False,True
+Mild anxiety symptoms,100,Symptoms consistent with heightened anxiety; many causes exist and clinical assessment matters.,"Sleep, exercise, reduce stimulants | Seek care for panic, persistent distress, or suicidal thoughts",,Psychological therapies preferred first-line in many cases | Medicines only if prescribed,True,True,False,True
+Mild dehydration,100,"Fluid deficit from inadequate intake or losses (heat, diarrhea, vomiting).","Oral rehydration | Seek urgent care for confusion, fainting, inability to keep fluids down",Fluids with electrolytes as appropriate,Oral rehydration solution,True,True,True,True
+miscarriage,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Mitral Valve Disease,100,,,,Heart medicines only as prescribed by a clinician,False,False,False,True
+Mittelschmerz,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Mixed Connective Tissue Disease,100,Mixed Connective Tissue Disease -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+mono,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Mononucleosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Mononucleosis (EBV),100,Mononucleosis (EBV) -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Mucocele,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Mucoepidermoid carcinoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Multiple Myeloma,101,Multiple Myeloma -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+multiple sclerosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Mumps,101,Mumps -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Muscle Spasm,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Muscular Dystrophy,100,,,,Supportive and multidisciplinary care | Medicines only for specific problems if prescribed,False,False,False,True
+Musculoskeletal back strain,100,Mechanical strain of back muscles/ligaments; often related to lifting or posture.,"Relative rest, gradual activity | Seek urgent care for saddle anesthesia, bowel/bladder loss, progressive leg weakness",,Simple analgesics if appropriate | Avoid prolonged bed rest,True,True,False,True
+myasthenia gravis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Myelodysplastic Syndrome,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Myoclonus,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Myofascial Pain Syndrome,100,,,,Multimodal pain management plan | Medicines only if prescribed,False,False,False,True
+Myopia,100,,,,Corrective lenses or procedures as advised by an eye-care professional,False,False,False,True
+Myositis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Narcolepsy,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Neonatal Jaundice,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Neuralgia,100,,,,Multimodal pain management plan | Medicines only if prescribed,False,False,False,True
+Neuroblastoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Neuromyelitis Optica,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Neuropathic Pain,100,,,,Multimodal pain management plan | Medicines only if prescribed,False,False,False,True
+neutropenia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Non-Hodgkin Lymphoma,100,Non-Hodgkin Lymphoma -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Nonalcoholic Liver Disease (NASH),100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Normal Pressure Hydrocephalus,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Normal-Tension Glaucoma,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+Nose Disorder,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+obesity,100,,,,Lifestyle measures | Medicines only if prescribed,False,False,False,True
+Ocular Hypertension,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+Omphalitis,100,,,,Emergency medical care only,False,False,False,True
+Open-Angle Glaucoma,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+Open Wound from Surgical Incision,100,,,,Wound care | Antibiotics only if clinician-directed,False,False,False,True
+Opioid Use Disorder,100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Optic Neuritis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Oral Leukoplakia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Orbital Cellulitis,100,,,,Emergency medical care only,False,False,False,True
+Orthorexia Nervosa,100,,,,Specialist-led psychological and nutritional care | Medicines only if prescribed for associated conditions,False,False,False,True
+osteoarthritis,100,,,,Topical or oral analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+Osteoarthritis (symptomatic),100,Degenerative joint disease causing activity-related pain and stiffness.,Activity modification | Weight management if relevant | Seek care for acute hot swollen joint,,Topical or oral analgesics if appropriate | Other therapies only clinician-directed,True,True,False,True
+Osteochondrosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+osteoporosis,100,,,,Calcium / vitamin D and lifestyle measures as advised | Bone-protective medicines only if prescribed,False,False,False,True
+Osteosarcoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Other Specified Feeding or Eating Disorder (OSFED),100,,,,Specialist-led psychological and nutritional care | Medicines only if prescribed for associated conditions,False,False,False,True
+Otitis Media,100,,,,Analgesia if appropriate | Antibiotics only if clinician decides they are indicated,False,False,False,True
+Otitis media (possible),100,"Middle-ear inflammation, more common in children.","Clinical ear examination recommended | Seek care for severe pain, swelling behind ear, or neurological symptoms",,Analgesia if appropriate | Antibiotics only if clinician decides they are indicated,True,True,False,True
+Otosclerosis,100,,,,Hearing assessment by an audiologist or ENT clinician,False,False,False,True
+Ovarian Cancer,101,Ovarian Cancer -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+ovarian cyst,100,,,,Simple analgesics if appropriate | Monitoring as advised,False,False,False,True
+Ovarian Torsion,100,,,,Emergency medical care only,False,False,False,True
+Overflow Incontinence,100,,,,Pelvic floor / bladder training | Medicines only if prescribed,False,False,False,True
+Pain after an Operation,100,,,,Analgesia as directed by the surgical team,False,False,False,True
+Pancreatic Cancer,101,Pancreatic Cancer -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+pancreatitis,100,,,,Hospital-based supportive care | Pain relief only as directed by a clinician,False,False,False,True
+Panic Attack,100,,,,Psychological therapies preferred first-line in many cases | Medicines only if prescribed,False,False,False,True
+Panic disorder,100,,,,Psychological therapies preferred first-line in many cases | Medicines only if prescribed,False,False,False,True
+Parasitic Infections,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Parathyroid Adenoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Parkinson Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+parkinson's disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Parotid stones,100,,,,Hydration and gland massage as advised | Other therapies only clinician-directed,False,False,False,True
+Pelvic Inflammatory Disease,101,Pelvic Inflammatory Disease -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Pelvic Organ Prolapse,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Pemphigus,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Pemphigus Vulgaris,100,Pemphigus Vulgaris -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Penile Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Peptic Ulcer,100,,,,Antacids | H2 blockers or PPIs only as advised by a clinician | Treatment of H. pylori only if tested and prescribed,False,False,False,True
+Pericarditis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Peritonitis,100,,,,Emergency medical care only,False,False,False,True
+Peritonsillar Abscess,100,,,,Emergency medical care only,False,False,False,True
+Pertussis (Whooping Cough),100,Pertussis (Whooping Cough) -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Peyronie Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Pharyngitis,100,,,,Supportive care | Paracetamol or ibuprofen if appropriate for age,False,False,False,True
+Pheochromocytoma,100,Pheochromocytoma -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Pica,100,,,,Specialist-led psychological and nutritional care | Medicines only if prescribed for associated conditions,False,False,False,True
+Pigmentary Glaucoma,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+Pilonidal Cyst,100,,,,Procedural care and antibiotics only if clinician-directed,False,False,False,True
+Pineal Tumor,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Pinguecula,100,,,,Lubricating drops | Other therapies only if prescribed,False,False,False,True
+pink eye,100,,,,Supportive care | Conjunctival lubricating drops | Other drops only if prescribed,False,False,False,True
+Pinworm Infection,100,,,,Anthelmintic only as advised by a clinician or pharmacist,False,False,False,True
+Pituitary Adenoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Pituitary Disorder,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Pituitary Tumor,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Placenta Previa,100,,,,Emergency medical care only,False,False,False,True
+plantar fasciitis,100,,,,Simple analgesics if appropriate | Supportive footwear / physiotherapy as advised,False,False,False,True
+Pleomorphic adenoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+pleural effusion,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+pneumonia,100,,,,Antibiotics / antivirals only if prescribed after assessment,False,False,False,True
+Pneumonia (possible — seek care),100,Infection of the lung parenchyma. Requires clinical assessment; not a self-care diagnosis.,"Seek medical care promptly | Urgent care if breathing is laboured, confusion, or low oxygen symptoms",,Antibiotics / antivirals only if prescribed after assessment,True,True,False,True
+pneumothorax,100,,,,Emergency medical care only,False,False,False,True
+Poisoning due to Analgesics,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+Poisoning due to Antidepressants,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+Polycystic Kidney Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Polycystic Ovarian Syndrome,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Polycystic Ovary Syndrome,101,Polycystic Ovary Syndrome -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Polycythemia Vera,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Polymyalgia Rheumatica,101,Polymyalgia Rheumatica -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Polymyositis,100,Polymyositis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Possible cardiac chest pain — seek emergency care,100,"Pattern that can indicate acute coronary syndrome. This is a triage signal, not a diagnosis.",Call emergency services for suspected heart attack symptoms | Do not wait for this app,,Emergency medical care only,True,True,False,True
+Possible meningitis features — seek emergency care,100,"Combination of fever, severe headache, and neck stiffness is an emergency pattern.",Seek emergency care immediately,,Emergency medical care only,True,True,False,True
+post traumatic stress disorder,100,,,,Psychological therapies | Medicines only if prescribed by a mental health clinician,False,False,False,True
+Postpartum Depression,100,,,,Psychological therapies preferred first-line in many cases | Antidepressants only if prescribed,False,False,False,True
+Preeclampsia,101,Preeclampsia -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Pregnancy-Induced Hypertension,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Pregnancy-Related Back Pain,100,,,,Simple analgesics if appropriate (check with a clinician in pregnancy) | Physiotherapy as advised,False,False,False,True
+Premature Ventricular Contractions (PVCs),100,,,,Rhythm or rate-control therapies only as prescribed by a clinician,False,False,False,True
+Premenstrual Tension Syndrome,100,,,,Lifestyle measures | Medicines only if prescribed,False,False,False,True
+Presbycusis,100,,,,Hearing assessment by an audiologist or ENT clinician,False,False,False,True
+Priapism,100,,,,Emergency medical care only,False,False,False,True
+Primary Insomnia,100,,,,Address underlying cause | Hypnotics only short-term if prescribed,False,False,False,True
+Primary Peritoneal Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Prostate Cancer,101,Prostate Cancer -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Prostatitis,100,,,,Antibiotics only if prescribed | Other therapies only clinician-directed,False,False,False,True
+Protein Deficiency,100,,,,Dietary correction | Supplements only as advised after testing,False,False,False,True
+Pseudogout,100,Pseudogout -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Pseudohypoparathyroidism,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Psoriasis,101,Psoriasis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Psoriatic Arthritis,100,Psoriatic Arthritis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+psychosis,100,,,,Psychological therapies | Medicines only if prescribed by a mental health clinician,False,False,False,True
+Pterygium,100,,,,Lubricating drops | Other therapies only if prescribed,False,False,False,True
+Pulmonary Congestion,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+pulmonary embolism,100,,,,Emergency medical care only,False,False,False,True
+Pulmonary Eosinophilia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Pulmonary Fibrosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+pulmonary hypertension,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Pulmonic Valve Disease,100,,,,Heart medicines only as prescribed by a clinician,False,False,False,True
+Pyelonephritis,101,Pyelonephritis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Pyloric stenosis,100,,,,Surgical assessment by a paediatric specialist,False,False,False,True
+Rabies,101,Rabies -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Reactive Arthritis,100,Reactive Arthritis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Recurrent salivary stones,100,,,,Hydration and gland massage as advised | Other therapies only clinician-directed,False,False,False,True
+Restless Leg Syndrome,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Restless Legs Syndrome,100,Restless Legs Syndrome -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+retinal detachment,100,,,,Emergency medical care only,False,False,False,True
+Retinoblastoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+rhabdomyolysis,100,,,,Emergency medical care only,False,False,False,True
+Rhabdomyosarcoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+rheumatoid arthritis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Rocky Mountain Spotted Fever,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Rosacea,100,Rosacea -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Rotator Cuff Injury,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Round Ligament Pain,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Rubella,101,Rubella -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Rumination Disorder,100,,,,Specialist-led psychological and nutritional care | Medicines only if prescribed for associated conditions,False,False,False,True
+Sarcoidosis,101,Sarcoidosis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Scabies,100,,,,Prescribed or pharmacist-advised scabicide,False,False,False,True
+Scarlet Fever,100,,,,Antibiotics only if prescribed after assessment,False,False,False,True
+schizophrenia,100,,,,Psychological therapies | Medicines only if prescribed by a mental health clinician,False,False,False,True
+sciatica,100,,,,Simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+Scleritis,100,,,,Urgent eye assessment | Eye drops only if prescribed,False,False,False,True
+Scleroderma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Scleroderma (Systemic Sclerosis),100,Scleroderma (Systemic Sclerosis) -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Scurvy,100,,,,Dietary correction | Supplements only as advised after testing,False,False,False,True
+Seasonal allergic rhinitis,100,"IgE-mediated nasal and ocular reaction to environmental allergens (pollen, dust, etc.).",Reduce allergen exposure when possible | Seek care for uncontrolled asthma symptoms or severe reactions,No specific diet required,Non-sedating antihistamines (educational) | Intranasal corticosteroid spray (educational),True,True,True,True
+seasonal allergies,100,,,,Non-sedating antihistamines (educational) | Intranasal corticosteroid spray (educational),False,False,False,True
+sebaceous cyst,100,,,,Procedural care and antibiotics only if clinician-directed,False,False,False,True
+Seborrheic Dermatitis,101,Seborrheic Dermatitis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Secondary Glaucoma,100,,,,Pressure-lowering eye drops or procedures only as prescribed by an eye specialist,False,False,False,True
+"Sedative, Hypnotic, or Anxiolytic Use Disorder",100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Sedatives Poisoning,100,,,,Emergency medical care only | Poison control / emergency services advice,False,False,False,True
+sepsis,100,,,,Emergency medical care only,False,False,False,True
+shingles,100,,,,Antivirals only if prescribed (time-sensitive) | Simple analgesics if appropriate,False,False,False,True
+Sialolithiasis,100,,,,Hydration and gland massage as advised | Other therapies only clinician-directed,False,False,False,True
+sickle cell anemia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Sickle Cell Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+sinusitis,100,,,,Supportive care | Antibiotics only for selected bacterial cases as judged by a clinician,False,False,False,True
+Sinusitis (acute),100,"Inflammation of the paranasal sinuses, often following a cold.","Saline irrigation | Seek care for severe swelling, vision change, or high fever",,Supportive care | Antibiotics only for selected bacterial cases as judged by a clinician,True,True,False,True
+Sjögren's syndrome,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Sjogren's Syndrome,100,Sjogren's Syndrome -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Sleep Apnea,101,Sleep Apnea -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Soft Tissue Sarcoma,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Spinal Cord Tumor,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Spondylitis,100,,,,Simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+spondylosis,100,,,,Simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+sprained ankle,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+sprained knee,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+sprained wrist,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Squamous Cell Carcinoma,101,Squamous Cell Carcinoma -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Stenosis of the Tear Duct,100,,,,Tear duct massage as advised | Procedures only if clinician-directed,False,False,False,True
+Stevens-Johnson Syndrome,100,Stevens-Johnson Syndrome -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Stimulant Use Disorder,100,,,,Treatment only through a clinician or addiction specialist,False,False,False,True
+Stomach Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+stomach flu,100,,,,Oral rehydration solution | Antiemetics only if clinician-directed,False,False,False,True
+stomach ulcer,100,,,,Antacids | H2 blockers or PPIs only as advised by a clinician | Treatment of H. pylori only if tested and prescribed,False,False,False,True
+strep throat,100,,,,Antibiotics only if prescribed after assessment,False,False,False,True
+Stress Incontinence,100,,,,Pelvic floor / bladder training | Medicines only if prescribed,False,False,False,True
+stroke,100,,,,Emergency medical care only,False,False,False,True
+Subdural hemorrhage,100,,,,Emergency medical care only,False,False,False,True
+Submandibular stones,100,,,,Hydration and gland massage as advised | Other therapies only clinician-directed,False,False,False,True
+Syndrome of Inappropriate Secretion of ADH (SIADH),100,,,,Correction of the underlying cause under clinician supervision,False,False,False,True
+Syphilis,100,,,,Antimicrobials only if prescribed after testing,False,False,False,True
+Syringomyelia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Temporomandibular Joint Disorder,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Tension Headache,101,Tension Headache -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Tension / mechanical neck pain,100,Common mechanical neck pain often linked to posture or strain.,"Ergonomics | Seek care for trauma, neurological symptoms, or severe unremitting pain",,Simple analgesics if appropriate,True,True,False,True
+Tension-type headache,100,Most common primary headache; often bilateral pressure without severe migraine features.,"Hydration, sleep, stress reduction | Seek care for sudden severe or progressive headache",,Paracetamol or ibuprofen if appropriate,True,True,False,True
+Testicular Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Testicular Torsion,100,Testicular Torsion -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Tetanus,101,Tetanus -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Thalassemia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Thoracic Aortic Aneurysm,100,,,,Emergency medical care only,False,False,False,True
+thoracic radiculopathy,100,,,,Simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+Threatened Pregnancy,100,,,,Emergency medical care only,False,False,False,True
+Thrombocytopenia,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Thrombophlebitis,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Thyroid Cancer,101,Thyroid Cancer -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Thyroid Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+thyroid nodules,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Tietze Syndrome,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Torticollis,100,,,,Rest and simple analgesics if appropriate | Physiotherapy as advised by a clinician,False,False,False,True
+Toxoplasmosis,100,Toxoplasmosis -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Transient ischemic attack,100,,,,Emergency medical care only,False,False,False,True
+traumatic brain injury,100,,,,Rest and gradual return to activity | Simple analgesics if appropriate | Emergency care if symptoms worsen,False,False,False,True
+Trichomoniasis,100,,,,Antimicrobials only if prescribed after testing,False,False,False,True
+Tuberculosis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Tuberous Sclerosis,100,,,,Supportive and multidisciplinary care | Medicines only for specific problems if prescribed,False,False,False,True
+Turner syndrome,100,,,,Supportive and multidisciplinary care | Medicines only for specific problems if prescribed,False,False,False,True
+type 1 diabetes,100,,,,Insulin only as prescribed | Lifestyle measures,False,False,False,True
+type 2 diabetes,100,,,,Lifestyle measures | Medicines only if prescribed after diagnosis,False,False,False,True
+Type 2 diabetes symptoms (possible),100,Suggestive metabolic symptoms; diagnosis requires blood tests by a clinician.,"Arrange clinical testing | Seek urgent care for vomiting, confusion, or severe dehydration",,Lifestyle measures | Medicines only if prescribed after diagnosis,True,True,False,True
+Typhoid Fever,101,Typhoid Fever -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+ulcerative colitis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+upper respiratory infection,100,,,,Supportive care | Saline nasal rinse | Paracetamol for discomfort if age-appropriate,False,False,False,True
+Urethral Valves,100,,,,Surgical assessment by a paediatric specialist,False,False,False,True
+Urge Incontinence,100,,,,Pelvic floor / bladder training | Medicines only if prescribed,False,False,False,True
+Urinary Stones (Kidney Stones),100,,,,Fluids and simple analgesics if appropriate | Other therapies only clinician-directed,False,False,False,True
+Urinary tract infection,101,Bacterial infection of the urinary tract. More common in females.,Seek care promptly | Do not ignore fever or flank pain (possible kidney involvement),,Antibiotics only if prescribed after clinical assessment,True,True,False,True
+Urinary Tract Infection (Adult),100,Urinary Tract Infection (Adult) -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Urinary Tract Infection (UTI),100,,,,Antibiotics only if prescribed,False,False,False,True
+Urticaria (Hives),100,,,,Non-sedating antihistamines (educational) | Trigger avoidance,False,False,False,True
+Uterine Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Uterine Fibroids,101,Uterine Fibroids -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Vaginal Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Vaginal Cyst,100,,,,Procedural care and antibiotics only if clinician-directed,False,False,False,True
+Vaginal Yeast Infection,100,,,,Antifungal treatment only as advised by a clinician or pharmacist,False,False,False,True
+Varicella (Chickenpox),100,Varicella (Chickenpox) -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Varicose Veins,100,,,,Compression stockings as advised | Procedures only if clinician-directed,False,False,False,True
+Vasculitis,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Vesicoureteral Reflux,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Viral Warts,100,,,,Topical or procedural treatments only as advised by a clinician,False,False,False,True
+Vitamin A Deficiency,100,,,,Dietary correction | Supplements only as advised after testing,False,False,False,True
+Vitamin B12 Deficiency,100,,,,Dietary correction | Supplements only as advised after testing,False,False,False,True
+vitamin d deficiency,100,,,,Dietary correction | Supplements only as advised after testing,False,False,False,True
+Vitiligo,100,Vitiligo -- clinical condition with characteristic presentation; see your physician for evaluation.,Seek professional evaluation for new or worsening symptoms,,Therapies only as prescribed after a clinical evaluation,True,True,False,True
+Vitreous Hemorrhage,100,,,,Emergency medical care only,False,False,False,True
+Vocal cord polyp,100,,,,Voice rest | Procedures only if clinician-directed,False,False,False,True
+Volvulus,100,,,,Emergency medical care only,False,False,False,True
+Von Hippel-Lindau Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Von Willebrand Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Vulvar Cancer,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Vulvodynia,100,,,,Topical or oral therapies only if prescribed after assessment,False,False,False,True
+Warthin tumor,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+West Nile Virus,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Wharton's duct stones,100,,,,Hydration and gland massage as advised | Other therapies only clinician-directed,False,False,False,True
+Whooping Cough,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Wilms Tumor,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Wilson Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Wilson's Disease,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True
+Zika Virus,100,,,,Therapies only as prescribed after a clinical evaluation,False,False,False,True

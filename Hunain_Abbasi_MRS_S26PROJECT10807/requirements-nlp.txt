@@ -1,0 +1,5 @@
+# Optional biomedical neural NLP dependencies (NER + BioClinicalBERT embeddings).
+# Install with: pip install -r requirements-nlp.txt
+# Or with uv:   uv sync --extra nlp
+transformers==4.46.3
+torch==2.5.1

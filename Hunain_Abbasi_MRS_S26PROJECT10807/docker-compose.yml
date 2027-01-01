@@ -1,0 +1,27 @@
+# UI and API as separate stateless containers with resource limits and read-only filesystems.
+services:
+  ui:
+    build: .
+    ports: ["8501:8501"]
+    read_only: true
+    tmpfs: ["/tmp", "/home/mediguide/.streamlit"]
+    mem_limit: 1g
+    cpus: 1.0
+    restart: unless-stopped
+  api:
+    build: .
+    command: ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports: ["8000:8000"]
+    environment:
+      MEDIGUIDE_API_KEY: "${MEDIGUIDE_API_KEY:?set a secret API key}"
+    read_only: true
+    tmpfs: ["/tmp"]
+    mem_limit: 1g
+    cpus: 1.0
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 40s
+      retries: 3
+    restart: unless-stopped

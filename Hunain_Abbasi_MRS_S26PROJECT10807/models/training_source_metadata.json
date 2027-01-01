@@ -1,0 +1,20 @@
+﻿{
+  "dataset_version": "1.3.0",
+  "archive": "Training_synthetic_augmented.zip",
+  "archive_entry": "Training_synthetic_augmented.csv",
+  "archive_sha256": "6557bfdc76e10ee406784aab8a57117c7d86c2e6d0fa71bc0607af571f763a3e",
+  "rows": 64744,
+  "labels": 647,
+  "features": 1495,
+  "rows_per_label": {
+    "100": 603,
+    "101": 44
+  },
+  "row_level_provenance_available": false,
+  "provenance_assessment": "All rows are treated as synthetic/generated model-development examples based on the supplied archive name; no patient-level validation is claimed.",
+  "unique_symptom_vectors": 64686,
+  "conflicting_label_vector_groups": 50,
+  "rows_in_conflicting_label_groups": 108,
+  "duplicate_rows_beyond_first": 58,
+  "clinical_validation": "none"
+}

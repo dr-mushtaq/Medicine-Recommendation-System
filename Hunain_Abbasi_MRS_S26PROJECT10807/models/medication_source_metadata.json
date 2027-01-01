@@ -1,0 +1,12 @@
+{
+  "source_file": "medications.csv (user-supplied)",
+  "installed_as": "models/medications.csv",
+  "sha256": "c4ade4585fa404ed941d22d58368cde087c3334720f60bb4fb715b4c44114029",
+  "condition_rows": 647,
+  "unique_conditions": 647,
+  "listed_entries": 873,
+  "newly_covered_conditions": 533,
+  "existing_condition_entries_preserved": 114,
+  "independent_clinical_review": "not established by this import",
+  "caveat": "Some entries are general care guidance or clinician-directed cautions rather than named medicines; informational references, not prescriptions."
+}

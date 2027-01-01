@@ -1,0 +1,44 @@
+{
+  "schema_version": 5,
+  "dataset_type": "user_supplied_balanced_synthetic_training_archive",
+  "clinical_status": "educational synthetic model-development data; no independent patient-level clinical validation",
+  "conditions": 647,
+  "symptoms": 1495,
+  "training_rows": 64744,
+  "feature_count": 1495,
+  "source_of_condition_profiles": "models/Training_synthetic_augmented.zip; single CSV member, supplied by the user",
+  "source_archive_sha256": "6557bfdc76e10ee406784aab8a57117c7d86c2e6d0fa71bc0607af571f763a3e",
+  "archive_member_sha256": "D5EAAC40A69AA6097CA9B517AD8718624965142B48E69F28AC8453B2AC1CD094",
+  "row_level_provenance_available": false,
+  "per_label_training_rows": {"100": 603, "101": 44},
+  "synthetic_generation": "Archive filename identifies synthetic augmentation; internal generation procedure and row-level provenance were not supplied",
+  "important_limit": "All rows are treated as synthetic/generated model-development examples. They are not patient outcomes, independent clinical evidence, or proof of diagnostic accuracy.",
+  "references": [
+    {
+      "organization": "CDC",
+      "topic": "Common cold",
+      "url": "https://www.cdc.gov/common-cold/about/index.html"
+    },
+    {
+      "organization": "CDC",
+      "topic": "Influenza clinical signs",
+      "url": "https://www.cdc.gov/flu/hcp/clinical-signs/"
+    },
+    {
+      "organization": "CDC",
+      "topic": "Acute bronchitis",
+      "url": "https://www.cdc.gov/acute-bronchitis/about/index.html"
+    },
+    {
+      "organization": "NIDDK",
+      "topic": "GERD symptoms and causes",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
+    },
+    {
+      "organization": "NIDDK",
+      "topic": "Diabetes symptoms and causes",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+    }
+  ],
+  "merge_policy": "normalize disease and symptom labels; merge duplicate disease labels into one class; merge duplicate symptom names into one feature; retain original rows and append one source profile per unique imported disease"
+}
